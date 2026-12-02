@@ -8,11 +8,11 @@ Sección: EC...
 ---
 
 ## 👥 Integrantes del Grupo
--
--
--
--
--
+-Luis Simbaña
+-Bryan Ortiz
+-Johan Ortiz
+-David Tapia
+-David Pilaguano
 
 ---
 
