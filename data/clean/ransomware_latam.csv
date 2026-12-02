@@ -1,0 +1,1634 @@
+pais,fecha,anio,sector,grupo
+México,2021-09-10 00:40:42.332684,2021,Comercio,lockbit2
+Brasil,2021-09-10 00:40:42.367887,2021,Manufactura,lockbit2
+Brasil,2021-09-10 00:40:42.886293,2021,Servicios profesionales,lockbit2
+Brasil,2021-09-18 21:12:39.013249,2021,Servicios profesionales,lockbit2
+Brasil,2021-09-22 04:11:35.552102,2021,Servicios profesionales,lockbit2
+Brasil,2021-10-12 18:21:28.986832,2021,Agricultura,lockbit2
+México,2021-11-02 22:20:05.467151,2021,Manufactura,lockbit2
+Perú,2021-11-06 07:33:07.799884,2021,Comercio,lockbit2
+Brasil,2021-11-24 16:16:09.122869,2021,Manufactura,lockbit2
+México,2021-11-27 01:16:08.110628,2021,Tecnología y telecomunicaciones,lockbit2
+Colombia,2021-11-28 08:58:45.692485,2021,Desconocido,arvinclub
+Brasil,2021-12-21 20:28:17.454755,2021,Salud,atomsilo
+Brasil,2021-12-21 20:28:18.355635,2021,Desconocido,atomsilo
+Brasil,2022-02-04 23:29:54.437459,2022,Manufactura,lockbit2
+México,2022-02-08 15:28:46.258343,2022,Finanzas y seguros,lockbit2
+México,2022-02-12 20:21:50.607538,2022,Comercio,lockbit2
+Chile,2022-02-14 20:32:36.559241,2022,Comercio,lockbit2
+México,2022-02-15 18:25:52.950416,2022,Manufactura,lockbit2
+Brasil,2022-02-16 00:31:39.371137,2022,Manufactura,lv
+Colombia,2022-02-24 10:22:23.279937,2022,Tecnología y telecomunicaciones,lockbit2
+Brasil,2022-02-25 12:23:24.926166,2022,Manufactura,hive
+Argentina,2022-03-01 16:21:57.108084,2022,Finanzas y seguros,lockbit2
+Colombia,2022-03-12 12:19:13.830500,2022,Desconocido,lockbit2
+Colombia,2022-03-26 16:20:22.680165,2022,Comercio,lockbit2
+Argentina,2022-04-02 08:18:46.408596,2022,Agricultura,lockbit2
+Colombia,2022-04-09 12:21:20.123351,2022,Desconocido,lockbit2
+Argentina,2022-04-25 11:28:53.315456,2022,Tecnología y telecomunicaciones,lockbit2
+Perú,2022-04-26 21:12:10.071326,2022,Servicios profesionales,hive
+Chile,2022-05-16 10:28:53.143414,2022,Finanzas y seguros,lockbit2
+México,2022-05-16 10:28:55.944230,2022,Manufactura,lockbit2
+Argentina,2022-05-16 11:46:32.942447,2022,Servicios profesionales,lockbit2
+Brasil,2022-05-17 18:30:03.506959,2022,Comercio,lockbit2
+Colombia,2022-05-30 22:28:17.090227,2022,Tecnología y telecomunicaciones,hive
+Brasil,2022-05-30 22:28:20.006107,2022,Tecnología y telecomunicaciones,hive
+México,2022-06-06 09:26:40.052152,2022,Gobierno,lockbit2
+Argentina,2022-06-23 13:50:17.240967,2022,Tecnología y telecomunicaciones,hive
+Argentina,2022-07-22 18:50:59.769901,2022,Finanzas y seguros,lockbit3
+Argentina,2022-07-28 14:55:36.206453,2022,Otros servicios,lockbit3
+Brasil,2022-08-28 22:48:47.561997,2022,Servicios profesionales,lockbit3
+Brasil,2022-09-03 12:48:09.496429,2022,Educación,ransomexx
+Brasil,2022-09-05 10:55:31.849678,2022,Energía,lockbit3
+Brasil,2022-09-06 08:07:33.970420,2022,Turismo y entretenimiento,lockbit3
+Perú,2022-09-09 13:12:27.903561,2022,Agricultura,lockbit3
+Colombia,2022-09-14 03:50:30.294106,2022,Agricultura,lockbit3
+Chile,2022-09-14 21:11:06.041342,2022,Gobierno,lockbit3
+Colombia,2022-09-14 21:11:08.707119,2022,Finanzas y seguros,lockbit3
+Brasil,2022-09-22 13:35:44.556293,2022,Servicios profesionales,lockbit3
+Perú,2022-10-21 21:57:18.887656,2022,Educación,blackbyte
+México,2022-10-26 17:52:31.078809,2022,Gobierno,blackbyte
+Brasil,2022-10-31 09:32:57.887711,2022,Tecnología y telecomunicaciones,lockbit3
+Argentina,2022-10-31 09:32:58.162311,2022,Tecnología y telecomunicaciones,lockbit3
+México,2022-10-31 09:32:58.594292,2022,Servicios profesionales,lockbit3
+Brasil,2022-11-01 19:01:36.075167,2022,Salud,lockbit3
+Brasil,2022-11-05 08:59:13.043049,2022,Agricultura,blackbyte
+México,2022-11-09 21:02:12.462397,2022,Servicios profesionales,lockbit3
+Brasil,2022-11-15 13:52:04.362601,2022,Comercio,lockbit3
+Brasil,2022-11-21 14:16:28.884440,2022,Comercio,onyx
+México,2022-11-21 14:16:29.148427,2022,Comercio,onyx
+Argentina,2022-11-22 17:31:09.009006,2022,Manufactura,blackbyte
+Brasil,2022-12-10 07:38:20.978075,2022,Salud,lockbit3
+México,2022-12-12 13:41:51.818861,2022,Finanzas y seguros,lockbit3
+México,2022-12-22 20:02:28.367805,2022,Servicios profesionales,clop
+Brasil,2022-12-23 08:56:33.356441,2022,Servicios profesionales,royal
+Brasil,2022-12-23 08:56:33.390607,2022,Energía,royal
+México,2022-12-25 14:48:54.829302,2022,Tecnología y telecomunicaciones,royal
+Brasil,2022-12-27 13:26:46.861575,2022,Servicios profesionales,royal
+Brasil,2022-12-29 20:33:09.482841,2022,Transporte y logística,blackbyte
+Colombia,2023-01-04 23:09:22.380941,2023,Educación,clop
+Colombia,2023-01-07 09:14:13.868146,2023,Manufactura,lockbit3
+México,2023-01-07 11:56:52.220196,2023,Gobierno,lockbit3
+Brasil,2023-01-16 13:41:42.340079,2023,Manufactura,lockbit3
+Ecuador,2023-01-28 21:26:19.264797,2023,Finanzas y seguros,vicesociety
+México,2023-01-30 05:36:06.296585,2023,Transporte y logística,lockbit3
+Brasil,2023-02-02 02:38:08.823145,2023,Servicios profesionales,lockbit3
+México,2023-02-02 07:20:02.791027,2023,Comercio,royal
+México,2023-02-02 23:31:11.416353,2023,Manufactura,lockbit3
+Colombia,2023-02-06 15:13:32.647812,2023,Gobierno,lockbit3
+Argentina,2023-02-14 11:23:08.764741,2023,Energía,lockbit3
+Brasil,2023-02-18 11:36:15.071574,2023,Finanzas y seguros,lockbit3
+Brasil,2023-02-20 13:37:29.039225,2023,Manufactura,royal
+Argentina,2023-02-21 19:24:40.720633,2023,Finanzas y seguros,lockbit3
+Brasil,2023-02-22 15:17:56.624176,2023,Servicios profesionales,lockbit3
+Brasil,2023-02-28 13:25:46.509160,2023,Educación,lockbit3
+Argentina,2023-03-09 23:22:37.731449,2023,Comercio,medusa
+Brasil,2023-03-11 13:19:15.509152,2023,Salud,lockbit3
+Brasil,2023-03-11 13:21:29.570710,2023,Servicios profesionales,lockbit3
+Perú,2023-03-11 13:58:43.119653,2023,Gobierno,darkpower
+México,2023-03-18 17:12:40.020641,2023,Servicios profesionales,medusa
+Argentina,2023-03-19 19:09:24.343747,2023,Agricultura,lockbit3
+Perú,2023-03-21 11:09:43.118880,2023,Energía,lockbit3
+Colombia,2023-03-23 13:14:18.614927,2023,Manufactura,clop
+Chile,2023-03-24 11:09:05.593487,2023,Servicios profesionales,clop
+Argentina,2023-03-24 11:10:33.917949,2023,Tecnología y telecomunicaciones,clop
+México,2023-03-24 21:35:53.511752,2023,Finanzas y seguros,clop
+Brasil,2023-03-25 21:14:52.022662,2023,Finanzas y seguros,stormous
+Argentina,2023-03-25 21:14:55.633793,2023,Educación,stormous
+Brasil,2023-03-27 17:17:04.573683,2023,Tecnología y telecomunicaciones,stormous
+Chile,2023-04-03 12:45:29.308277,2023,Tecnología y telecomunicaciones,medusa
+Chile,2023-04-09 19:07:55.421752,2023,Manufactura,blackbyte
+Perú,2023-04-10 16:44:32.459812,2023,Comercio,lockbit3
+Brasil,2023-04-11 13:45:25.917824,2023,Manufactura,lockbit3
+Chile,2023-04-13 01:47:51.491478,2023,Servicios profesionales,lockbit3
+Brasil,2023-04-17 17:00:38.913300,2023,Agricultura,crosslock
+Brasil,2023-04-21 08:49:57.491917,2023,Agricultura,lockbit3
+Argentina,2023-04-23 18:48:52.673396,2023,Tecnología y telecomunicaciones,lockbit3
+Colombia,2023-04-24 21:48:15.654563,2023,Agricultura,lockbit3
+Brasil,2023-04-28 16:44:58.522404,2023,Manufactura,blackbasta
+Colombia,2023-05-05 11:20:27.264509,2023,Servicios profesionales,qilin
+Brasil,2023-05-05 11:20:28.133427,2023,Comercio,qilin
+Chile,2023-05-05 21:58:20.769086,2023,Tecnología y telecomunicaciones,medusa
+Chile,2023-05-10 02:54:14.046670,2023,Finanzas y seguros,medusa
+México,2023-05-11 13:56:58.601585,2023,Manufactura,lockbit3
+México,2023-05-11 13:57:25.687589,2023,Comercio,lockbit3
+México,2023-05-16 20:54:28.550089,2023,Servicios profesionales,lockbit3
+Chile,2023-05-22 05:48:58.722771,2023,Tecnología y telecomunicaciones,lockbit3
+México,2023-05-22 22:55:59.998878,2023,Servicios profesionales,play
+México,2023-05-23 11:04:56.732686,2023,Gobierno,8base
+Brasil,2023-05-23 11:07:07.060384,2023,Servicios profesionales,8base
+Brasil,2023-05-23 11:07:32.468634,2023,Servicios profesionales,8base
+Brasil,2023-05-23 11:07:58.662542,2023,Servicios profesionales,8base
+México,2023-05-23 11:13:07.200039,2023,Agricultura,8base
+Brasil,2023-05-23 11:18:23.459840,2023,Transporte y logística,8base
+Brasil,2023-05-23 11:23:14.424762,2023,Salud,8base
+Brasil,2023-05-23 16:05:29.432584,2023,Salud,nokoyawa
+Colombia,2023-05-26 14:54:58.385410,2023,Finanzas y seguros,lockbit3
+Colombia,2023-05-27 13:53:07.086486,2023,Agricultura,medusa
+Brasil,2023-05-27 17:49:10.508067,2023,Manufactura,dunghill
+Ecuador,2023-05-28 18:50:35.058417,2023,Energía,lockbit3
+Uruguay,2023-05-30 19:55:05.679161,2023,Finanzas y seguros,lockbit3
+Brasil,2023-06-03 03:56:53.117215,2023,Agricultura,mallox
+Brasil,2023-06-05 19:54:03.794121,2023,Manufactura,medusa
+Colombia,2023-06-06 20:54:51.925396,2023,Manufactura,lockbit3
+Brasil,2023-06-06 21:54:20.134394,2023,Manufactura,lockbit3
+Argentina,2023-06-09 13:00:14.168010,2023,Turismo y entretenimiento,qilin
+Chile,2023-06-10 00:04:56.724367,2023,Gobierno,rhysida
+Brasil,2023-06-11 10:54:41.021332,2023,Servicios profesionales,8base
+Argentina,2023-06-11 11:00:58.271685,2023,Finanzas y seguros,medusa
+Brasil,2023-06-11 11:03:30.722097,2023,Salud,8base
+Brasil,2023-06-11 11:03:56.812944,2023,Servicios profesionales,8base
+Brasil,2023-06-11 11:04:23.448005,2023,Servicios profesionales,8base
+Brasil,2023-06-11 11:04:51.187860,2023,Salud,8base
+Brasil,2023-06-11 11:05:19.433923,2023,Educación,8base
+Brasil,2023-06-11 12:52:47.922363,2023,Servicios profesionales,8base
+Colombia,2023-06-12 04:53:12.325839,2023,Transporte y logística,8base
+Brasil,2023-06-15 13:55:09.204631,2023,Manufactura,8base
+Perú,2023-06-17 21:55:07.015034,2023,Gobierno,lockbit3
+Brasil,2023-06-19 05:54:06.933145,2023,Agricultura,8base
+Brasil,2023-06-20 04:43:20.809773,2023,Finanzas y seguros,clop
+México,2023-07-06 13:53:30.413529,2023,Energía,akira
+México,2023-07-06 15:55:14.719047,2023,Salud,lockbit3
+México,2023-07-07 20:44:23.465464,2023,Energía,8base
+Perú,2023-07-11 09:14:17.621231,2023,Agricultura,8base
+Colombia,2023-07-12 08:00:42.392140,2023,Servicios profesionales,noescape
+Argentina,2023-07-13 05:59:25.841058,2023,Energía,8base
+Brasil,2023-07-16 19:56:53.116331,2023,Agricultura,lockbit3
+Brasil,2023-07-17 18:03:43.787084,2023,Servicios profesionales,stormous
+México,2023-07-24 19:04:08.600887,2023,Manufactura,play
+Argentina,2023-07-26 14:12:54.286103,2023,Tecnología y telecomunicaciones,alphv
+México,2023-07-26 14:24:08.521234,2023,Agricultura,alphv
+Argentina,2023-07-26 14:54:26.429959,2023,Agricultura,alphv
+Brasil,2023-07-26 14:58:13.628699,2023,Manufactura,alphv
+Colombia,2023-07-26 15:02:40.808738,2023,Finanzas y seguros,alphv
+Brasil,2023-07-26 15:08:48.367323,2023,Educación,alphv
+Chile,2023-07-26 15:12:49.620058,2023,Comercio,alphv
+Brasil,2023-07-26 15:21:32.609912,2023,Transporte y logística,alphv
+México,2023-07-26 15:25:35.216202,2023,Gobierno,alphv
+Chile,2023-07-26 15:31:33.709854,2023,Finanzas y seguros,alphv
+Brasil,2023-07-26 16:09:59.037990,2023,Educación,alphv
+México,2023-07-26 16:14:39.852526,2023,Finanzas y seguros,alphv
+Colombia,2023-07-26 16:18:43.193255,2023,Energía,alphv
+Brasil,2023-07-26 16:19:43.935774,2023,Gobierno,alphv
+Ecuador,2023-07-26 16:37:15.099620,2023,Gobierno,alphv
+Colombia,2023-07-26 16:38:18.249457,2023,Educación,alphv
+Brasil,2023-07-26 16:40:53.858362,2023,Tecnología y telecomunicaciones,alphv
+Brasil,2023-07-26 17:02:02.114589,2023,Servicios profesionales,alphv
+México,2023-07-26 17:19:20.096160,2023,Comercio,alphv
+Ecuador,2023-07-26 17:25:25.120707,2023,Gobierno,alphv
+México,2023-08-04 13:02:27.140726,2023,Manufactura,alphv
+Argentina,2023-08-07 12:05:46.775625,2023,Manufactura,akira
+Argentina,2023-08-12 09:07:15.976579,2023,Gobierno,rhysida
+Brasil,2023-08-19 11:13:47.249156,2023,Salud,lockbit3
+México,2023-08-19 11:14:19.316019,2023,Gobierno,lockbit3
+Colombia,2023-08-23 08:36:37.500566,2023,Otros servicios,arvinclub
+Brasil,2023-08-23 22:02:41.305559,2023,Tecnología y telecomunicaciones,lockbit3
+México,2023-08-24 07:42:08.107853,2023,Turismo y entretenimiento,cloak
+Brasil,2023-08-25 00:58:12.987079,2023,Educación,lockbit3
+Brasil,2023-08-25 01:07:14.859183,2023,Salud,noescape
+México,2023-08-25 07:00:15.060937,2023,Servicios profesionales,8base
+México,2023-08-26 08:34:04.938950,2023,Gobierno,8base
+Argentina,2023-08-28 11:40:16.166469,2023,Comercio,qilin
+Perú,2023-08-29 20:45:52.119790,2023,Turismo y entretenimiento,lockbit3
+Uruguay,2023-08-31 23:42:05.152775,2023,Servicios profesionales,lockbit3
+Brasil,2023-09-05 05:42:35.514886,2023,Salud,trigona
+Brasil,2023-09-05 16:03:34.344018,2023,Agricultura,cactus
+Chile,2023-09-06 07:00:58.886043,2023,Energía,8base
+México,2023-09-06 23:30:56.455585,2023,Agricultura,lockbit3
+Brasil,2023-09-06 23:32:21.130152,2023,Manufactura,lockbit3
+Brasil,2023-09-07 14:22:58.993638,2023,Gobierno,8base
+México,2023-09-12 08:39:47.792036,2023,Finanzas y seguros,alphv
+México,2023-09-14 07:11:21.526782,2023,Educación,noescape
+Uruguay,2023-09-14 18:59:42.380236,2023,Tecnología y telecomunicaciones,knight
+México,2023-09-16 13:02:37.943229,2023,Agricultura,lockbit3
+Brasil,2023-09-16 13:08:02.473989,2023,Servicios profesionales,lockbit3
+Brasil,2023-09-18 07:04:48.151511,2023,Servicios profesionales,8base
+Brasil,2023-09-23 10:12:30.975841,2023,Transporte y logística,stormous
+México,2023-09-26 11:10:19.365982,2023,Gobierno,losttrust
+Argentina,2023-09-26 11:10:35.068833,2023,Agricultura,losttrust
+Brasil,2023-09-29 22:08:05.697887,2023,Servicios profesionales,lockbit3
+Brasil,2023-10-02 01:17:36.429943,2023,Educación,rhysida
+México,2023-10-03 02:41:37.345656,2023,Educación,noescape
+Brasil,2023-10-03 07:04:06.475443,2023,Transporte y logística,knight
+Brasil,2023-10-09 05:32:19.549507,2023,Tecnología y telecomunicaciones,alphv
+Perú,2023-10-09 08:31:45.859194,2023,Manufactura,lockbit3
+Brasil,2023-10-13 08:02:17.714739,2023,Transporte y logística,ransomed
+Brasil,2023-10-13 08:02:53.697495,2023,Servicios profesionales,ransomed
+Brasil,2023-10-13 08:03:30.814650,2023,Servicios profesionales,ransomed
+Argentina,2023-10-13 11:38:42.264085,2023,Salud,knight
+Colombia,2023-10-14 11:32:03.416624,2023,Tecnología y telecomunicaciones,arvinclub
+México,2023-10-17 04:13:36.829285,2023,Comercio,noescape
+Brasil,2023-10-19 19:11:47.320570,2023,Gobierno,blacksuit
+México,2023-10-23 16:18:07.414773,2023,Energía,noescape
+Chile,2023-10-24 22:12:47.925342,2023,Manufactura,lockbit3
+Argentina,2023-10-30 11:23:02.831289,2023,Turismo y entretenimiento,medusa
+México,2023-10-30 21:11:07.963629,2023,Transporte y logística,lockbit3
+Brasil,2023-10-31 06:12:59.092813,2023,Transporte y logística,knight
+Chile,2023-10-31 06:13:37.375445,2023,Educación,knight
+Brasil,2023-10-31 06:17:23.964269,2023,Comercio,knight
+Brasil,2023-11-01 16:13:30.551556,2023,Comercio,blackbasta
+Brasil,2023-11-03 17:33:55.307350,2023,Salud,lockbit3
+Brasil,2023-11-05 20:53:14.264578,2023,Salud,medusa
+Brasil,2023-11-06 02:30:02.224186,2023,Agricultura,alphv
+Uruguay,2023-11-06 11:28:57.385330,2023,Tecnología y telecomunicaciones,cactus
+México,2023-11-11 12:55:17.185954,2023,Transporte y logística,lockbit3
+Ecuador,2023-11-11 18:56:25.480538,2023,Transporte y logística,lockbit3
+México,2023-11-13 14:47:14.575214,2023,Energía,hunters
+Brasil,2023-11-17 08:09:48.971954,2023,Manufactura,incransom
+Brasil,2023-11-24 13:01:35.339154,2023,Servicios profesionales,alphv
+Colombia,2023-11-24 20:48:30.216307,2023,Servicios profesionales,noescape
+México,2023-11-29 14:26:59.219898,2023,Agricultura,akira
+Brasil,2023-11-30 13:35:22.188833,2023,Servicios profesionales,knight
+Chile,2023-12-04 14:36:24.568854,2023,Manufactura,akira
+Perú,2023-12-10 17:27:11.612297,2023,Gobierno,lockbit3
+Argentina,2023-12-12 15:10:30.479736,2023,Servicios profesionales,akira
+México,2023-12-13 19:00:40.149180,2023,Otros servicios,lockbit3
+Argentina,2023-12-13 23:13:05.999624,2023,Comercio,dragonforce
+Brasil,2023-12-19 19:19:23.805154,2023,Manufactura,toufan
+Argentina,2023-12-22 20:36:00.666722,2023,Manufactura,lockbit3
+México,2023-12-22 22:05:48.053838,2023,Servicios profesionales,lockbit3
+México,2023-12-23 00:27:19.552590,2023,Transporte y logística,lockbit3
+Brasil,2023-12-24 08:29:07.837179,2023,Gobierno,alphv
+México,2023-12-28 16:08:45.553586,2023,Agricultura,cactus
+Brasil,2024-01-07 11:15:46.741047,2024,Agricultura,knight
+Brasil,2024-01-16 20:57:52.731210,2024,Agricultura,noname
+Brasil,2024-01-18 22:28:45.898131,2024,Educación,stormous
+Brasil,2024-01-19 16:21:51.167147,2024,Energía,hunters
+México,2024-01-20 11:52:56.278027,2024,Turismo y entretenimiento,lockbit3
+México,2024-01-21 16:25:18.741573,2024,Servicios profesionales,lockbit3
+Brasil,2024-01-26 16:33:00.009872,2024,Servicios profesionales,akira
+Brasil,2024-01-29 15:15:36.245229,2024,Servicios profesionales,knight
+México,2024-01-31 08:53:03.591772,2024,Servicios profesionales,lockbit3
+Perú,2024-01-31 22:33:07.209953,2024,Gobierno,lockbit3
+Perú,2024-02-01 03:01:52.022181,2024,Energía,rhysida
+México,2024-02-01 23:04:26.676181,2024,Servicios profesionales,threeam
+Argentina,2024-02-02 15:51:10.708166,2024,Finanzas y seguros,knight
+Argentina,2024-02-02 22:32:50.208126,2024,Salud,stormous
+Colombia,2024-02-04 10:52:57.217271,2024,Servicios profesionales,knight
+Brasil,2024-02-05 13:31:12.642881,2024,Servicios profesionales,lockbit3
+Argentina,2024-02-08 17:47:14.809101,2024,Tecnología y telecomunicaciones,akira
+Brasil,2024-02-10 20:10:13.609178,2024,Gobierno,ransomhub
+Argentina,2024-02-12 10:28:36.812021,2024,Agricultura,lockbit3
+Ecuador,2024-02-12 10:34:10.981551,2024,Gobierno,lockbit3
+México,2024-02-14 12:11:13.182138,2024,Tecnología y telecomunicaciones,trigona
+México,2024-02-14 12:11:57.189270,2024,Servicios profesionales,trigona
+Argentina,2024-02-15 11:56:43.180802,2024,Tecnología y telecomunicaciones,lockbit3
+Colombia,2024-02-15 11:58:32.007237,2024,Servicios profesionales,lockbit3
+Chile,2024-02-16 12:06:04.807984,2024,Manufactura,lockbit3
+Brasil,2024-02-17 09:09:14.487206,2024,Transporte y logística,hunters
+México,2024-02-18 17:57:28.087045,2024,Agricultura,medusa
+Chile,2024-02-21 19:16:01.324068,2024,Tecnología y telecomunicaciones,akira
+Chile,2024-02-24 11:52:50.198362,2024,Servicios profesionales,qilin
+Argentina,2024-02-26 03:47:38.183131,2024,Otros servicios,stormous
+Brasil,2024-03-01 19:10:59.391694,2024,Comercio,ransomhub
+México,2024-03-03 16:14:30.091307,2024,Servicios profesionales,alphv
+Brasil,2024-03-04 21:36:26.461825,2024,Manufactura,stormous
+Colombia,2024-03-04 21:36:31.382172,2024,Energía,stormous
+Argentina,2024-03-06 14:43:34.234309,2024,Servicios profesionales,akira
+Brasil,2024-03-07 14:57:31.583737,2024,Finanzas y seguros,ransomhub
+Colombia,2024-03-08 14:42:29.965286,2024,Tecnología y telecomunicaciones,ransomhub
+México,2024-03-14 17:51:13.074528,2024,Servicios profesionales,hunters
+México,2024-03-21 00:25:45.660608,2024,Manufactura,raworld
+Brasil,2024-03-21 13:22:47.212649,2024,Agricultura,ransomhub
+Brasil,2024-03-24 13:52:04.758680,2024,Energía,cloak
+Perú,2024-03-25 01:30:26.882925,2024,Gobierno,incransom
+México,2024-03-26 23:52:07.234820,2024,Comercio,rhysida
+México,2024-03-27 08:51:08.972096,2024,Salud,8base
+México,2024-03-28 21:23:06.529450,2024,Tecnología y telecomunicaciones,redransomware
+México,2024-03-30 17:55:35.466923,2024,Servicios profesionales,trigona
+Brasil,2024-04-02 02:56:08.293768,2024,Servicios profesionales,raworld
+Ecuador,2024-04-02 16:27:44.089725,2024,Tecnología y telecomunicaciones,qilin
+Brasil,2024-04-05 05:52:53.309408,2024,Turismo y entretenimiento,ransomhub
+Brasil,2024-04-09 18:26:26.529835,2024,Servicios profesionales,akira
+Brasil,2024-04-13 10:40:08.862780,2024,Manufactura,hunters
+Brasil,2024-04-15 01:36:40.718247,2024,Tecnología y telecomunicaciones,darkvault
+Colombia,2024-04-16 21:46:38.776100,2024,Energía,ransomhub
+Brasil,2024-04-18 07:47:23.677281,2024,Manufactura,ransomhub
+Ecuador,2024-04-19 09:32:05.305195,2024,Salud,dispossessor
+México,2024-04-19 11:14:57.231192,2024,Tecnología y telecomunicaciones,dispossessor
+Brasil,2024-04-22 04:36:40.432900,2024,Salud,qiulong
+Brasil,2024-04-22 04:37:14.113846,2024,Servicios profesionales,qiulong
+Perú,2024-04-22 12:38:25.488822,2024,Gobierno,ransomexx
+Brasil,2024-04-23 02:00:47.923489,2024,Salud,qiulong
+Brasil,2024-04-24 00:10:12.685358,2024,Salud,qiulong
+Brasil,2024-04-25 00:17:01.138591,2024,Salud,qiulong
+Brasil,2024-04-25 02:03:01.187399,2024,Transporte y logística,darkvault
+México,2024-04-26 20:24:38.160765,2024,Tecnología y telecomunicaciones,play
+Brasil,2024-04-29 05:14:19.422251,2024,Salud,qiulong
+Ecuador,2024-04-29 06:40:58.363395,2024,Agricultura,spacebears
+Colombia,2024-04-29 10:12:15.972944,2024,Tecnología y telecomunicaciones,spacebears
+México,2024-04-29 14:15:16.203264,2024,Tecnología y telecomunicaciones,8base
+Brasil,2024-04-29 15:38:09.214545,2024,Tecnología y telecomunicaciones,apos
+Brasil,2024-04-29 15:38:12.897021,2024,Servicios profesionales,apos
+Argentina,2024-05-02 14:14:43.476383,2024,Agricultura,rhysida
+México,2024-05-03 14:31:28.854001,2024,Educación,ransomhub
+Colombia,2024-05-04 08:47:54.442098,2024,Desconocido,cloak
+México,2024-05-06 13:30:59.909726,2024,Gobierno,lockbit3
+México,2024-05-06 16:38:54.443479,2024,Transporte y logística,darkvault
+Brasil,2024-05-07 02:00:14.332927,2024,Tecnología y telecomunicaciones,darkvault
+Brasil,2024-05-08 16:35:33.934698,2024,Salud,rhysida
+México,2024-05-09 10:38:19.078533,2024,Servicios profesionales,lockbit3
+Colombia,2024-05-09 10:41:34.686574,2024,Servicios profesionales,lockbit3
+Chile,2024-05-09 10:43:33.383759,2024,Agricultura,lockbit3
+Brasil,2024-05-09 12:45:15.848030,2024,Gobierno,lockbit3
+Brasil,2024-05-09 12:47:19.024682,2024,Servicios profesionales,lockbit3
+México,2024-05-09 12:54:08.563443,2024,Servicios profesionales,lockbit3
+Perú,2024-05-09 13:08:59.542780,2024,Servicios profesionales,lockbit3
+Argentina,2024-05-09 13:10:57.058537,2024,Finanzas y seguros,lockbit3
+México,2024-05-09 13:18:53.579945,2024,Energía,lockbit3
+Argentina,2024-05-09 16:36:07.413745,2024,Servicios profesionales,lockbit3
+Brasil,2024-05-09 18:42:34.781079,2024,Transporte y logística,ransomhub
+Argentina,2024-05-09 19:12:58.125215,2024,Finanzas y seguros,zerotolerance
+Brasil,2024-05-09 22:39:39.588205,2024,Transporte y logística,lockbit3
+Brasil,2024-05-09 22:41:23.971560,2024,Agricultura,lockbit3
+Chile,2024-05-09 22:42:28.205919,2024,Tecnología y telecomunicaciones,lockbit3
+Chile,2024-05-13 12:32:43.916749,2024,Finanzas y seguros,cactus
+México,2024-05-13 14:29:33.824755,2024,Tecnología y telecomunicaciones,cactus
+Colombia,2024-05-13 22:31:14.352950,2024,Servicios profesionales,dragonforce
+Brasil,2024-05-14 06:36:55.135253,2024,Manufactura,ransomhub
+Brasil,2024-05-14 06:37:32.499316,2024,Finanzas y seguros,ransomhub
+Brasil,2024-05-15 05:32:11.986638,2024,Salud,arcusmedia
+Colombia,2024-05-15 05:33:20.023903,2024,Manufactura,arcusmedia
+Brasil,2024-05-15 05:35:05.581804,2024,Agricultura,arcusmedia
+Argentina,2024-05-15 05:36:30.338955,2024,Tecnología y telecomunicaciones,arcusmedia
+Brasil,2024-05-15 05:38:40.949118,2024,Servicios profesionales,arcusmedia
+Brasil,2024-05-15 05:39:50.004269,2024,Servicios profesionales,arcusmedia
+Brasil,2024-05-15 05:40:59.069123,2024,Gobierno,arcusmedia
+Brasil,2024-05-16 04:40:59.779392,2024,Tecnología y telecomunicaciones,threeam
+Brasil,2024-05-18 14:45:24.011436,2024,Educación,arcusmedia
+México,2024-05-28 22:53:06.577618,2024,Tecnología y telecomunicaciones,redransomware
+México,2024-05-29 14:48:19.870928,2024,Servicios profesionales,blackout
+México,2024-05-29 14:51:01.382806,2024,Transporte y logística,dragonforce
+Argentina,2024-05-30 14:56:33.342109,2024,Finanzas y seguros,clop
+Colombia,2024-06-04 00:58:21.123712,2024,Servicios profesionales,arcusmedia
+Colombia,2024-06-04 00:58:56.696210,2024,Tecnología y telecomunicaciones,arcusmedia
+Argentina,2024-06-04 14:49:02.429498,2024,Agricultura,mallox
+México,2024-06-04 14:49:07.997506,2024,Tecnología y telecomunicaciones,mallox
+Brasil,2024-06-04 23:12:09.391355,2024,Manufactura,ransomhub
+Brasil,2024-06-04 23:13:08.360063,2024,Finanzas y seguros,ransomhub
+Brasil,2024-06-04 23:16:50.220985,2024,Transporte y logística,ransomhub
+Colombia,2024-06-04 23:30:27.928193,2024,Energía,ransomhub
+Brasil,2024-06-04 23:53:28.559903,2024,Manufactura,ransomhub
+Brasil,2024-06-04 23:55:17.276602,2024,Servicios profesionales,ransomhub
+Brasil,2024-06-04 23:58:14.048619,2024,Tecnología y telecomunicaciones,ransomhub
+Brasil,2024-06-08 12:38:48.745650,2024,Transporte y logística,qilin
+Brasil,2024-06-12 07:07:47.923678,2024,Salud,ransomhub
+Argentina,2024-06-13 05:52:46.171373,2024,Energía,play
+Perú,2024-06-23 10:39:02.285288,2024,Servicios profesionales,medusa
+Brasil,2024-06-24 15:34:22.845457,2024,Finanzas y seguros,ransomhub
+Brasil,2024-06-24 15:35:29.889192,2024,Tecnología y telecomunicaciones,ransomhub
+Brasil,2024-06-24 22:23:31.002955,2024,Servicios profesionales,qiulong
+Argentina,2024-06-25 15:55:44.363438,2024,Finanzas y seguros,darkvault
+Argentina,2024-06-27 12:35:42.813167,2024,Transporte y logística,akira
+Brasil,2024-06-27 22:15:45.286972,2024,Turismo y entretenimiento,ransomhub
+Brasil,2024-06-30 01:12:32.509259,2024,Salud,darkvault
+Brasil,2024-07-02 16:40:59.651770,2024,Servicios profesionales,akira
+Perú,2024-07-03 16:38:06.005617,2024,Energía,akira
+Perú,2024-07-05 21:03:02.938191,2024,Agricultura,qilin
+Chile,2024-07-11 16:33:45.647569,2024,Finanzas y seguros,akira
+Brasil,2024-07-12 08:33:14.081516,2024,Salud,ransomcortex
+Brasil,2024-07-12 08:33:51.357452,2024,Manufactura,ransomcortex
+Brasil,2024-07-16 19:34:33.563672,2024,Servicios profesionales,ransomhub
+Brasil,2024-07-18 17:09:42.469563,2024,Manufactura,ransomhub
+Argentina,2024-07-18 22:05:09.476712,2024,Gobierno,hunters
+México,2024-07-19 04:39:33.607351,2024,Gobierno,rhysida
+Brasil,2024-07-23 12:03:21.798540,2024,Finanzas y seguros,medusa
+Brasil,2024-07-23 12:05:20.953281,2024,Tecnología y telecomunicaciones,medusa
+Brasil,2024-07-25 07:28:17.940019,2024,Servicios profesionales,medusa
+Brasil,2024-07-26 09:51:10.811980,2024,Finanzas y seguros,ransomhub
+México,2024-07-26 09:51:44.902544,2024,Comercio,ransomhub
+Brasil,2024-07-26 10:04:29.033003,2024,Manufactura,meow
+Brasil,2024-07-31 16:05:29.086023,2024,Transporte y logística,akira
+México,2024-08-01 13:39:51.956753,2024,Energía,akira
+Perú,2024-08-07 14:37:11.927999,2024,Tecnología y telecomunicaciones,ransomhub
+Brasil,2024-08-08 07:03:44.720098,2024,Servicios profesionales,darkvault
+Brasil,2024-08-08 07:07:22.713537,2024,Servicios profesionales,darkvault
+México,2024-08-08 08:28:37.549806,2024,Tecnología y telecomunicaciones,cactus
+Perú,2024-08-11 07:50:40.230089,2024,Salud,lockbit3
+Argentina,2024-08-12 23:02:42.241256,2024,Manufactura,braincipher
+Brasil,2024-08-13 07:34:11.841426,2024,Manufactura,helldown
+México,2024-08-15 10:00:22.217501,2024,Turismo y entretenimiento,darkvault
+Brasil,2024-08-16 14:25:28.792205,2024,Gobierno,qilin
+Brasil,2024-08-19 22:10:41.737855,2024,Salud,ransomhub
+México,2024-08-22 07:19:47.333798,2024,Gobierno,lockbit3
+Colombia,2024-08-22 20:14:38.819307,2024,Transporte y logística,killsec
+Brasil,2024-08-22 21:34:39.538106,2024,Servicios profesionales,dragonforce
+Brasil,2024-08-23 19:59:24.411545,2024,Transporte y logística,killsec
+Perú,2024-08-26 19:09:01.375577,2024,Turismo y entretenimiento,meow
+Argentina,2024-08-28 18:26:15.434930,2024,Manufactura,bianlian
+Colombia,2024-08-31 20:24:23.860009,2024,Salud,meow
+Brasil,2024-08-31 20:26:40.496156,2024,Agricultura,meow
+México,2024-09-01 07:34:44.869579,2024,Finanzas y seguros,hunters
+Brasil,2024-09-05 15:30:08.449545,2024,Manufactura,akira
+Brasil,2024-09-05 17:03:38.366831,2024,Servicios profesionales,lockbit3
+Colombia,2024-09-12 12:12:16.070687,2024,Salud,lockbit3
+Argentina,2024-09-12 18:03:25.064589,2024,Agricultura,meow
+Brasil,2024-09-14 08:20:41.563720,2024,Tecnología y telecomunicaciones,medusa
+México,2024-09-14 15:03:19.884463,2024,Tecnología y telecomunicaciones,ransomexx
+Brasil,2024-09-15 17:10:49.044922,2024,Gobierno,lockbit3
+Argentina,2024-09-18 09:08:31.753984,2024,Servicios profesionales,ransomhub
+Argentina,2024-09-18 09:17:43.312266,2024,Turismo y entretenimiento,ransomhub
+Argentina,2024-09-23 10:08:55.725667,2024,Manufactura,trinity
+México,2024-09-23 19:00:34.013505,2024,Agricultura,lockbit3
+Uruguay,2024-09-23 20:36:40.597798,2024,Agricultura,eldorado
+Brasil,2024-09-24 10:35:10.435317,2024,Tecnología y telecomunicaciones,arcusmedia
+Brasil,2024-09-24 10:37:17.497359,2024,Agricultura,arcusmedia
+Brasil,2024-09-27 00:12:44.773445,2024,Transporte y logística,ransomhub
+Brasil,2024-09-28 19:55:00.792486,2024,Agricultura,ransomhub
+Brasil,2024-09-29 01:46:15.812973,2024,Gobierno,killsec
+México,2024-09-29 12:12:27.134130,2024,Servicios profesionales,meow
+Brasil,2024-09-30 17:29:23.253995,2024,Tecnología y telecomunicaciones,blackbyte
+Brasil,2024-09-30 22:32:22.409461,2024,Tecnología y telecomunicaciones,eldorado
+Colombia,2024-10-01 11:35:41.950114,2024,Gobierno,meow
+Brasil,2024-10-01 16:12:05.863123,2024,Servicios profesionales,madliberator
+Brasil,2024-10-02 07:10:59.532698,2024,Tecnología y telecomunicaciones,trinity
+Colombia,2024-10-04 10:42:22.251045,2024,Tecnología y telecomunicaciones,orca
+México,2024-10-09 01:09:11.289272,2024,Educación,killsec
+Perú,2024-10-13 10:13:31.362954,2024,Gobierno,medusa
+México,2024-10-14 06:07:05.616064,2024,Salud,ransomhub
+Brasil,2024-10-19 16:10:37.151246,2024,Salud,ransomhub
+Chile,2024-10-20 18:04:59.384048,2024,Turismo y entretenimiento,arcusmedia
+México,2024-10-20 18:06:05.184319,2024,Otros servicios,arcusmedia
+Brasil,2024-10-20 18:08:12.693289,2024,Servicios profesionales,arcusmedia
+Colombia,2024-10-21 10:39:49.765679,2024,Servicios profesionales,meow
+México,2024-10-21 22:55:46.634481,2024,Servicios profesionales,lockbit3
+México,2024-10-24 18:44:40.370820,2024,Transporte y logística,ransomhub
+Brasil,2024-10-25 16:47:03.393621,2024,Gobierno,killsec
+Perú,2024-10-25 17:39:12.367755,2024,Transporte y logística,ransomhub
+Brasil,2024-10-27 07:18:07.154002,2024,Servicios profesionales,ransomhub
+Brasil,2024-10-27 19:22:18.189288,2024,Salud,apos
+Brasil,2024-10-28 07:14:27.784608,2024,Finanzas y seguros,killsec
+Brasil,2024-10-28 22:10:10.654219,2024,Servicios profesionales,braincipher
+Brasil,2024-10-31 13:28:14.909627,2024,Manufactura,threeam
+México,2024-10-31 15:29:47.903167,2024,Manufactura,ransomhub
+Brasil,2024-11-01 11:39:29.264303,2024,Energía,ransomhouse
+Chile,2024-11-01 21:30:57.751071,2024,Educación,ransomhub
+Argentina,2024-11-01 21:34:02.269476,2024,Gobierno,ransomhub
+Brasil,2024-11-04 17:40:33.088063,2024,Tecnología y telecomunicaciones,ransomhub
+Brasil,2024-11-05 08:49:11.719515,2024,Manufactura,dragonforce
+Perú,2024-11-05 14:53:08.756467,2024,Servicios profesionales,ransomhub
+Brasil,2024-11-06 15:16:16.549693,2024,Servicios profesionales,fog
+Chile,2024-11-07 16:47:45.659170,2024,Finanzas y seguros,meow
+Uruguay,2024-11-08 10:05:58.676552,2024,Servicios profesionales,apt73
+Brasil,2024-11-08 14:58:41.209999,2024,Servicios profesionales,medusa
+Brasil,2024-11-09 12:10:26.263248,2024,Agricultura,apt73
+Argentina,2024-11-11 00:10:27.729054,2024,Finanzas y seguros,hunters
+Brasil,2024-11-13 00:39:12.860968,2024,Manufactura,killsec
+México,2024-11-13 16:39:45.176909,2024,Manufactura,braincipher
+Argentina,2024-11-13 16:40:55.145591,2024,Servicios profesionales,braincipher
+Brasil,2024-11-14 09:48:14.195091,2024,Servicios profesionales,sarcoma
+Ecuador,2024-11-14 22:41:34.562078,2024,Servicios profesionales,akira
+Uruguay,2024-11-14 22:43:52.676301,2024,Servicios profesionales,akira
+México,2024-11-15 19:23:23.522605,2024,Gobierno,ransomhub
+Brasil,2024-11-18 21:02:56.796211,2024,Tecnología y telecomunicaciones,eldorado
+Argentina,2024-11-19 22:19:26.879212,2024,Servicios profesionales,safepay
+Argentina,2024-11-19 22:19:38.699184,2024,Salud,safepay
+Colombia,2024-11-20 02:25:13.913170,2024,Salud,killsec
+Brasil,2024-11-20 02:28:25.755567,2024,Manufactura,killsec
+México,2024-11-21 00:37:35.260422,2024,Tecnología y telecomunicaciones,arcusmedia
+Colombia,2024-11-21 17:46:07.460579,2024,Tecnología y telecomunicaciones,killsec
+Brasil,2024-11-23 16:08:10.207214,2024,Energía,hunters
+Perú,2024-11-23 16:52:39.382557,2024,Servicios profesionales,apt73
+Brasil,2024-11-25 06:23:12.565173,2024,Servicios profesionales,lynx
+México,2024-11-26 11:26:42.151972,2024,Salud,ransomhub
+Brasil,2024-11-26 18:04:55.371995,2024,Servicios profesionales,apt73
+Argentina,2024-11-27 10:45:04.831963,2024,Salud,ransomhub
+Colombia,2024-11-27 10:48:25.179653,2024,Finanzas y seguros,ransomhub
+Brasil,2024-11-27 14:15:22.070435,2024,Tecnología y telecomunicaciones,ransomhub
+Colombia,2024-11-29 12:59:55.764340,2024,Manufactura,akira
+Brasil,2024-11-29 13:01:26.278507,2024,Manufactura,akira
+Perú,2024-11-30 10:01:02.466945,2024,Manufactura,sarcoma
+Perú,2024-11-30 19:41:50.725768,2024,Desconocido,cloak
+México,2024-12-02 17:15:47.179877,2024,Manufactura,braincipher
+Brasil,2024-12-03 18:15:40.828252,2024,Gobierno,apt73
+Brasil,2024-12-03 18:47:43.776963,2024,Tecnología y telecomunicaciones,ransomhub
+Brasil,2024-12-04 13:15:03.265816,2024,Servicios profesionales,funksec
+Brasil,2024-12-04 14:43:46.966971,2024,Agricultura,lockbit3
+Ecuador,2024-12-05 12:08:02.065215,2024,Agricultura,ransomhub
+Brasil,2024-12-07 20:13:19.138409,2024,Agricultura,funksec
+Brasil,2024-12-09 15:19:42.633363,2024,Servicios profesionales,funksec
+Brasil,2024-12-09 16:50:14.804702,2024,Servicios profesionales,apt73
+México,2024-12-10 13:06:47.370388,2024,Comercio,akira
+Chile,2024-12-11 08:50:25.315990,2024,Servicios profesionales,medusa
+México,2024-12-11 18:54:43.996425,2024,Manufactura,killsec
+Brasil,2024-12-12 06:35:50.241181,2024,Agricultura,sarcoma
+México,2024-12-12 09:54:57.200314,2024,Manufactura,braincipher
+México,2024-12-12 09:56:03.808730,2024,Finanzas y seguros,braincipher
+Colombia,2024-12-13 14:40:14.548040,2024,Servicios profesionales,funksec
+Colombia,2024-12-13 17:42:07.695523,2024,Finanzas y seguros,funksec
+Argentina,2024-12-15 09:54:18.276071,2024,Tecnología y telecomunicaciones,dragonransomware
+Chile,2024-12-15 09:54:53.234111,2024,Tecnología y telecomunicaciones,dragonransomware
+Uruguay,2024-12-15 09:55:09.104590,2024,Educación,dragonransomware
+Ecuador,2024-12-15 19:33:02.669839,2024,Salud,stormous
+Brasil,2024-12-16 12:26:00.989773,2024,Energía,akira
+Brasil,2024-12-17 12:34:41.225447,2024,Transporte y logística,fog
+Brasil,2024-12-17 16:24:45.293993,2024,Energía,akira
+Brasil,2024-12-17 21:50:15.587186,2024,Agricultura,funksec
+Argentina,2024-12-18 17:17:55.566726,2024,Gobierno,moneymessage
+Chile,2024-12-19 09:19:18.416107,2024,Tecnología y telecomunicaciones,funksec
+Brasil,2024-12-19 09:22:20.559159,2024,Servicios profesionales,funksec
+México,2024-12-20 04:27:36.175177,2024,Tecnología y telecomunicaciones,funksec
+Perú,2024-12-20 06:11:23.566338,2024,Gobierno,cloak
+Brasil,2024-12-20 15:27:28.461274,2024,Energía,ransomhub
+Brasil,2024-12-22 10:08:45.475465,2024,Finanzas y seguros,8base
+Argentina,2024-12-22 19:07:34.922213,2024,Servicios profesionales,funksec
+Argentina,2024-12-22 19:10:42.130452,2024,Tecnología y telecomunicaciones,funksec
+Brasil,2024-12-23 13:17:38.420691,2024,Manufactura,fog
+Brasil,2024-12-23 17:41:21.881478,2024,Servicios profesionales,apt73
+Argentina,2024-12-23 19:28:20.505581,2024,Tecnología y telecomunicaciones,ransomhub
+México,2024-12-25 17:28:19.587789,2024,Agricultura,sarcoma
+México,2024-12-26 06:44:54.728162,2024,Servicios profesionales,sarcoma
+Argentina,2024-12-26 13:40:18.733276,2024,Comercio,akira
+Brasil,2024-12-28 11:33:56.369133,2024,Servicios profesionales,funksec
+Brasil,2024-12-29 18:11:56.845642,2024,Tecnología y telecomunicaciones,arcusmedia
+Brasil,2024-12-29 18:19:21.886720,2024,Servicios profesionales,arcusmedia
+Brasil,2025-01-03 10:17:33.556226,2025,Manufactura,8base
+Perú,2025-01-04 15:35:47.144223,2025,Manufactura,eldorado
+Argentina,2025-01-04 15:36:50.333384,2025,Energía,eldorado
+Colombia,2025-01-04 16:29:32.283307,2025,Tecnología y telecomunicaciones,funksec
+Argentina,2025-01-06 13:54:09.232513,2025,Otros servicios,akira
+Brasil,2025-01-08 09:46:59.380366,2025,Agricultura,ransomhub
+Brasil,2025-01-10 15:16:10.041079,2025,Manufactura,akira
+Brasil,2025-01-10 15:51:42.624385,2025,Salud,akira
+México,2025-01-11 10:10:52.580850,2025,Servicios profesionales,clop
+México,2025-01-13 12:27:08.483535,2025,Gobierno,funksec
+Argentina,2025-01-13 21:32:46.682503,2025,Gobierno,lockbit3
+Colombia,2025-01-13 21:37:03.974988,2025,Agricultura,lockbit3
+Uruguay,2025-01-13 21:39:12.764944,2025,Servicios profesionales,lockbit3
+Brasil,2025-01-13 21:41:21.520236,2025,Agricultura,lockbit3
+Brasil,2025-01-13 21:43:29.591842,2025,Transporte y logística,lockbit3
+Colombia,2025-01-14 09:32:35.744306,2025,Salud,qilin
+Brasil,2025-01-14 12:15:14.206326,2025,Servicios profesionales,8base
+Brasil,2025-01-14 12:22:22.993276,2025,Agricultura,akira
+México,2025-01-15 22:33:07.435459,2025,Transporte y logística,safepay
+México,2025-01-15 22:36:46.935102,2025,Transporte y logística,safepay
+Colombia,2025-01-15 22:43:06.384278,2025,Desconocido,safepay
+Brasil,2025-01-16 03:37:02.742333,2025,Manufactura,ransomhub
+Chile,2025-01-16 10:05:18.961152,2025,Salud,killsec
+Brasil,2025-01-16 15:30:20.145034,2025,Agricultura,sarcoma
+Colombia,2025-01-17 15:22:30.894073,2025,Gobierno,funksec
+Brasil,2025-01-22 02:04:46.105653,2025,Salud,spacebears
+Argentina,2025-01-24 07:45:43.689884,2025,Salud,medusa
+México,2025-01-24 18:50:27.817448,2025,Tecnología y telecomunicaciones,ransomhub
+Brasil,2025-01-27 07:13:19.711863,2025,Agricultura,babuk2
+Colombia,2025-01-27 07:14:28.540731,2025,Agricultura,babuk2
+Brasil,2025-01-27 07:18:31.414604,2025,Turismo y entretenimiento,babuk2
+Brasil,2025-01-27 07:30:00.419441,2025,Manufactura,babuk2
+Brasil,2025-01-27 07:35:47.549845,2025,Tecnología y telecomunicaciones,babuk2
+Brasil,2025-01-27 07:40:30.365873,2025,Comercio,babuk2
+Colombia,2025-01-27 07:44:09.849888,2025,Finanzas y seguros,babuk2
+Brasil,2025-01-27 08:00:33.742227,2025,Servicios profesionales,babuk2
+Colombia,2025-01-27 08:13:22.579172,2025,Desconocido,babuk2
+México,2025-01-27 08:16:43.194319,2025,Gobierno,babuk2
+Brasil,2025-01-27 08:19:03.809719,2025,Manufactura,babuk2
+Brasil,2025-01-27 08:21:19.839870,2025,Transporte y logística,babuk2
+Brasil,2025-01-27 11:39:01.920679,2025,Manufactura,babuk2
+Brasil,2025-01-28 21:29:30.960108,2025,Tecnología y telecomunicaciones,funksec
+Chile,2025-01-31 15:19:24.632595,2025,Agricultura,akira
+Brasil,2025-02-01 00:54:40.078973,2025,Manufactura,arcusmedia
+Brasil,2025-02-01 00:57:41.736421,2025,Transporte y logística,arcusmedia
+Brasil,2025-02-01 00:59:12.982047,2025,Servicios profesionales,arcusmedia
+Brasil,2025-02-01 12:50:33.964944,2025,Educación,8base
+México,2025-02-03 11:18:50.792621,2025,Tecnología y telecomunicaciones,apt73
+México,2025-02-04 14:23:32.444198,2025,Manufactura,qilin
+Ecuador,2025-02-04 17:37:37.237501,2025,Salud,akira
+Argentina,2025-02-04 17:38:01.120925,2025,Energía,akira
+Colombia,2025-02-04 17:41:27.236444,2025,Tecnología y telecomunicaciones,akira
+Colombia,2025-02-04 17:41:51.606122,2025,Tecnología y telecomunicaciones,akira
+Brasil,2025-02-04 17:48:59.792579,2025,Manufactura,akira
+Chile,2025-02-04 17:51:35.633561,2025,Energía,akira
+Brasil,2025-02-04 17:52:23.583820,2025,Manufactura,akira
+Brasil,2025-02-06 07:59:06.925600,2025,Tecnología y telecomunicaciones,fog
+México,2025-02-10 15:19:50.100163,2025,Comercio,clop
+México,2025-02-11 04:19:50.209918,2025,Otros servicios,killsec
+Chile,2025-02-11 17:35:20.572483,2025,Educación,fog
+Colombia,2025-02-12 21:43:51.890837,2025,Manufactura,clop
+Brasil,2025-02-14 16:34:14.116082,2025,Comercio,akira
+Brasil,2025-02-17 16:56:39.020957,2025,Tecnología y telecomunicaciones,funksec
+Brasil,2025-02-20 16:17:12.614931,2025,Tecnología y telecomunicaciones,akira
+Colombia,2025-02-20 20:04:02.923793,2025,Transporte y logística,ransomhub
+México,2025-02-20 20:59:39.236943,2025,Salud,killsec
+Ecuador,2025-02-21 12:05:14.163615,2025,Energía,ransomhub
+Ecuador,2025-02-23 18:47:35.910839,2025,Tecnología y telecomunicaciones,fog
+Perú,2025-02-25 07:46:49.260371,2025,Energía,anubis
+Brasil,2025-02-25 10:52:15.349261,2025,Tecnología y telecomunicaciones,embargo
+México,2025-02-25 12:39:55.451638,2025,Educación,lockbit3
+Brasil,2025-02-25 12:41:25.168104,2025,Comercio,lockbit3
+México,2025-02-25 12:42:53.777252,2025,Manufactura,lockbit3
+México,2025-02-25 20:33:03.651993,2025,Manufactura,hunters
+Perú,2025-02-26 15:47:29.966825,2025,Agricultura,akira
+Chile,2025-02-26 18:09:40.351581,2025,Servicios profesionales,ransomhub
+Brasil,2025-02-27 12:22:02.247788,2025,Transporte y logística,lockbit3
+México,2025-02-27 16:24:35.132843,2025,Comercio,clop
+México,2025-02-27 16:26:40.897180,2025,Tecnología y telecomunicaciones,clop
+México,2025-02-27 16:27:09.375654,2025,Tecnología y telecomunicaciones,clop
+México,2025-02-27 16:28:06.545605,2025,Manufactura,clop
+Colombia,2025-02-27 16:28:34.035211,2025,Servicios profesionales,clop
+México,2025-02-27 16:38:37.744404,2025,Turismo y entretenimiento,clop
+Brasil,2025-02-27 16:46:02.035652,2025,Turismo y entretenimiento,clop
+México,2025-02-27 17:45:06.734344,2025,Servicios profesionales,clop
+México,2025-02-27 17:51:32.017598,2025,Tecnología y telecomunicaciones,clop
+Colombia,2025-02-28 14:21:51.073684,2025,Salud,medusalocker
+Brasil,2025-02-28 17:23:30.654755,2025,Tecnología y telecomunicaciones,funksec
+Brasil,2025-02-28 19:54:24.346745,2025,Tecnología y telecomunicaciones,funksec
+Argentina,2025-03-02 18:56:09.777931,2025,Gobierno,monti
+Brasil,2025-03-03 19:53:16.136928,2025,Comercio,arcusmedia
+Brasil,2025-03-03 20:00:19.734007,2025,Manufactura,arcusmedia
+Brasil,2025-03-04 04:48:48.035995,2025,Tecnología y telecomunicaciones,apos
+Perú,2025-03-04 10:17:49.794452,2025,Comercio,qilin
+Brasil,2025-03-04 15:02:20.007913,2025,Manufactura,fog
+Brasil,2025-03-04 16:30:18.816044,2025,Comercio,fog
+México,2025-03-05 13:45:32.281559,2025,Comercio,akira
+Colombia,2025-03-08 23:27:46.612337,2025,Tecnología y telecomunicaciones,ransomhub
+Argentina,2025-03-10 11:07:46.724873,2025,Agricultura,qilin
+Brasil,2025-03-10 19:23:53.013276,2025,Comercio,babuk2
+Brasil,2025-03-11 02:54:53.665138,2025,Gobierno,babuk2
+Colombia,2025-03-11 22:48:11.007765,2025,Agricultura,safepay
+Perú,2025-03-11 22:50:24.156737,2025,Salud,safepay
+México,2025-03-11 22:52:49.762452,2025,Turismo y entretenimiento,safepay
+Brasil,2025-03-12 03:48:21.663694,2025,Tecnología y telecomunicaciones,arcusmedia
+México,2025-03-13 00:02:35.179920,2025,Comercio,interlock
+Brasil,2025-03-14 08:00:24.465760,2025,Gobierno,babuk2
+Perú,2025-03-14 10:13:05.357612,2025,Tecnología y telecomunicaciones,babuk2
+Colombia,2025-03-14 15:18:45.916376,2025,Transporte y logística,akira
+Chile,2025-03-15 12:36:09.478440,2025,Tecnología y telecomunicaciones,qilin
+México,2025-03-15 19:27:08.079843,2025,Servicios profesionales,funksec
+Argentina,2025-03-17 08:38:38.580426,2025,Tecnología y telecomunicaciones,apos
+Colombia,2025-03-19 00:27:17.371119,2025,Transporte y logística,arcusmedia
+Perú,2025-03-19 13:48:45.336862,2025,Agricultura,akira
+Brasil,2025-03-19 19:55:10.541623,2025,Gobierno,babuk2
+Chile,2025-03-20 10:57:19.734060,2025,Comercio,hunters
+Argentina,2025-03-20 15:32:01.549185,2025,Salud,killsec
+Brasil,2025-03-21 22:04:51.255975,2025,Tecnología y telecomunicaciones,ransomhub
+Brasil,2025-03-22 16:00:31.308950,2025,Manufactura,sarcoma
+Brasil,2025-03-24 21:46:41.901858,2025,Tecnología y telecomunicaciones,ransomhub
+Argentina,2025-03-25 14:05:32.719643,2025,Transporte y logística,lockbit3
+México,2025-03-25 14:07:00.394025,2025,Tecnología y telecomunicaciones,lockbit3
+Argentina,2025-03-25 14:56:55.036191,2025,Desconocido,ransomhub
+Brasil,2025-03-25 15:18:34.654618,2025,Turismo y entretenimiento,akira
+Argentina,2025-03-26 07:10:55.692343,2025,Manufactura,ralord
+Brasil,2025-03-26 22:47:25.927574,2025,Otros servicios,akira
+Brasil,2025-03-27 19:38:43.842571,2025,Agricultura,ralord
+Colombia,2025-03-29 02:46:53.148970,2025,Salud,babuk2
+Brasil,2025-03-29 02:49:11.993029,2025,Manufactura,babuk2
+Colombia,2025-03-30 02:38:57.724440,2025,Desconocido,safepay
+México,2025-03-30 02:43:58.055974,2025,Tecnología y telecomunicaciones,safepay
+Brasil,2025-03-31 02:08:58.036718,2025,Agricultura,ralord
+Argentina,2025-03-31 02:11:58.781693,2025,Manufactura,ralord
+Brasil,2025-04-01 06:43:58.204937,2025,Tecnología y telecomunicaciones,killsec
+Brasil,2025-04-01 21:17:33.850443,2025,Servicios profesionales,babuk2
+México,2025-04-05 14:22:48.448888,2025,Manufactura,spacebears
+Chile,2025-04-05 23:41:37.860423,2025,Finanzas y seguros,vanhelsing
+México,2025-04-06 18:28:20.188900,2025,Manufactura,lockbit3
+Colombia,2025-04-08 20:10:59.700518,2025,Finanzas y seguros,crypto24
+Argentina,2025-04-13 20:33:34.162566,2025,Comercio,nightspire
+Chile,2025-04-13 20:33:58.158011,2025,Transporte y logística,nightspire
+México,2025-04-13 20:34:46.205597,2025,Educación,nightspire
+Brasil,2025-04-16 14:14:42.421195,2025,Transporte y logística,akira
+Brasil,2025-04-16 16:57:33.283064,2025,Gobierno,lockbit3
+Argentina,2025-04-18 13:43:19.935923,2025,Salud,qilin
+Chile,2025-04-18 16:15:13.203480,2025,Finanzas y seguros,akira
+Brasil,2025-04-19 04:46:04.892521,2025,Tecnología y telecomunicaciones,ralord
+Brasil,2025-04-21 12:42:42.581637,2025,Transporte y logística,sarcoma
+Perú,2025-04-21 21:13:01.563822,2025,Agricultura,akira
+Brasil,2025-04-22 15:19:20.693851,2025,Transporte y logística,cicada3301
+Argentina,2025-04-23 15:06:58.324070,2025,Otros servicios,rhysida
+Ecuador,2025-04-23 19:48:55.140399,2025,Gobierno,babuk2
+Brasil,2025-04-24 17:17:21.125915,2025,Comercio,akira
+México,2025-04-25 15:06:45.780802,2025,Transporte y logística,hunters
+Argentina,2025-04-28 10:31:00.964845,2025,Salud,gunra
+Brasil,2025-04-28 13:19:20.138629,2025,Tecnología y telecomunicaciones,nova
+Brasil,2025-04-28 13:29:30.035134,2025,Manufactura,nova
+Argentina,2025-04-28 13:30:57.099033,2025,Manufactura,nova
+Brasil,2025-04-28 16:46:28.228151,2025,Comercio,nightspire
+Perú,2025-05-01 22:47:12.500803,2025,Gobierno,rhysida
+Argentina,2025-05-02 07:25:42.402093,2025,Gobierno,j
+Brasil,2025-05-02 07:31:21.203521,2025,Educación,j
+Colombia,2025-05-05 10:23:04.518082,2025,Otros servicios,braincipher
+México,2025-05-05 20:09:48.010718,2025,Manufactura,imncrew
+Perú,2025-05-06 16:35:55.420765,2025,Comercio,safepay
+Brasil,2025-05-11 17:23:58.738722,2025,Tecnología y telecomunicaciones,devman
+Brasil,2025-05-12 16:46:11.135460,2025,Comercio,gunra
+Brasil,2025-05-12 17:17:57.442204,2025,Tecnología y telecomunicaciones,j
+Argentina,2025-05-12 17:23:59.795965,2025,Finanzas y seguros,j
+Brasil,2025-05-14 12:03:42.667848,2025,Educación,rhysida
+Argentina,2025-05-16 12:54:45.798715,2025,Energía,blacklock
+Brasil,2025-05-16 13:19:36.959692,2025,Tecnología y telecomunicaciones,blacklock
+Brasil,2025-05-18 08:10:13.128195,2025,Manufactura,rhysida
+Ecuador,2025-05-22 02:08:25.851090,2025,Finanzas y seguros,qilin
+Brasil,2025-05-24 12:25:57.309718,2025,Servicios profesionales,gunra
+Brasil,2025-05-26 10:43:12.452299,2025,Manufactura,rhysida
+Brasil,2025-05-26 10:52:47.500736,2025,Transporte y logística,gunra
+México,2025-05-26 17:14:08.874069,2025,Gobierno,devman
+Argentina,2025-05-26 20:45:57.776777,2025,Servicios profesionales,safepay
+Colombia,2025-05-27 11:56:26.856540,2025,Gobierno,hunters
+México,2025-05-29 12:53:57.874082,2025,Finanzas y seguros,safepay
+Colombia,2025-05-29 22:21:32.007899,2025,Comercio,safepay
+Brasil,2025-05-30 10:45:08.459930,2025,Comercio,arcusmedia
+Ecuador,2025-06-01 23:43:26.137366,2025,Educación,incransom
+Perú,2025-06-02 03:04:43.152104,2025,Salud,nightspire
+México,2025-06-02 06:08:16.778444,2025,Comercio,nightspire
+Brasil,2025-06-04 06:42:32.187035,2025,Servicios profesionales,sarcoma
+Chile,2025-06-04 12:38:30.786637,2025,Educación,lynx
+Colombia,2025-06-04 15:28:45.144633,2025,Tecnología y telecomunicaciones,worldleaks
+Argentina,2025-06-05 12:17:25.526009,2025,Agricultura,incransom
+Brasil,2025-06-05 12:36:29.808777,2025,Manufactura,lynx
+México,2025-06-05 13:12:49.992962,2025,Manufactura,akira
+Colombia,2025-06-05 14:22:45.423640,2025,Tecnología y telecomunicaciones,bert
+México,2025-06-06 17:38:26.399161,2025,Servicios profesionales,lynx
+Brasil,2025-06-06 22:49:36.507222,2025,Servicios profesionales,stormous
+Brasil,2025-06-07 14:48:22.941228,2025,Servicios profesionales,global
+Chile,2025-06-10 13:48:13.449948,2025,Energía,nightspire
+Perú,2025-06-10 22:23:34.335993,2025,Salud,direwolf
+Argentina,2025-06-14 05:12:07.658828,2025,Transporte y logística,handala
+Colombia,2025-06-14 10:07:43.772099,2025,Servicios profesionales,imncrew
+Brasil,2025-06-16 12:21:47.179224,2025,Servicios profesionales,lynx
+Brasil,2025-06-19 12:19:03.656428,2025,Manufactura,incransom
+Brasil,2025-06-19 12:19:33.576377,2025,Salud,incransom
+Ecuador,2025-06-20 00:52:07.561856,2025,Energía,nightspire
+Argentina,2025-06-21 21:36:45.669772,2025,Agricultura,j
+Perú,2025-06-24 09:13:26.458037,2025,Agricultura,sarcoma
+Brasil,2025-06-25 11:51:00.316545,2025,Otros servicios,worldleaks
+Ecuador,2025-06-30 18:23:57.457594,2025,Servicios profesionales,handala
+Colombia,2025-07-03 13:09:36.350361,2025,Gobierno,nova
+Argentina,2025-07-03 22:40:24.577357,2025,Agricultura,qilin
+México,2025-07-05 16:14:01.938059,2025,Servicios profesionales,arcusmedia
+Brasil,2025-07-07 14:51:49.638817,2025,Desconocido,cloak
+Brasil,2025-07-08 19:25:19.693166,2025,Educación,rebornvc
+Brasil,2025-07-08 20:19:32.032665,2025,Servicios profesionales,direwolf
+Brasil,2025-07-11 02:10:17.851572,2025,Manufactura,nova
+Brasil,2025-07-13 14:57:13.711467,2025,Energía,nightspire
+Argentina,2025-07-15 17:40:24.362082,2025,Tecnología y telecomunicaciones,lynx
+México,2025-07-16 21:50:07.420498,2025,Agricultura,safepay
+Brasil,2025-07-18 14:46:15.472132,2025,Transporte y logística,cicada3301
+Brasil,2025-07-18 14:47:09.216665,2025,Comercio,cicada3301
+Chile,2025-07-20 12:56:11.362046,2025,Educación,direwolf
+Colombia,2025-07-22 01:13:25.326498,2025,Manufactura,arcusmedia
+Argentina,2025-07-22 15:56:20.294402,2025,Servicios profesionales,crypto24
+Perú,2025-07-22 19:20:27.243083,2025,Finanzas y seguros,safepay
+Brasil,2025-07-23 20:48:59.907615,2025,Agricultura,incransom
+Colombia,2025-07-24 01:50:04.308349,2025,Tecnología y telecomunicaciones,incransom
+México,2025-07-26 13:17:39.560438,2025,Salud,global
+México,2025-07-26 13:17:43.935206,2025,Otros servicios,global
+Brasil,2025-07-28 07:47:50.206291,2025,Servicios profesionales,d4rk4rmy
+Brasil,2025-07-28 07:48:15.875352,2025,Tecnología y telecomunicaciones,d4rk4rmy
+Brasil,2025-07-30 10:43:29.249861,2025,Tecnología y telecomunicaciones,blackbyte
+Colombia,2025-07-30 16:27:43.470152,2025,Finanzas y seguros,qilin
+Brasil,2025-08-03 20:19:13.445591,2025,Finanzas y seguros,dragonforce
+Brasil,2025-08-04 22:48:01.507477,2025,Comercio,devman
+México,2025-08-05 14:10:10.953770,2025,Tecnología y telecomunicaciones,j
+Brasil,2025-08-05 20:38:03.439678,2025,Servicios profesionales,lynx
+Colombia,2025-08-06 14:48:09.087345,2025,Agricultura,sarcoma
+Colombia,2025-08-06 18:53:14.723146,2025,Manufactura,qilin
+Brasil,2025-08-12 23:19:12.904415,2025,Salud,arcusmedia
+Ecuador,2025-08-17 09:21:11.726856,2025,Tecnología y telecomunicaciones,warlock
+Colombia,2025-08-18 08:11:09.208414,2025,Gobierno,gunra
+Brasil,2025-08-18 08:39:41.968273,2025,Comercio,beast
+México,2025-08-19 09:49:26.525341,2025,Salud,killsec
+Brasil,2025-08-20 13:36:32.288454,2025,Comercio,medusa
+Brasil,2025-08-20 16:42:32.502232,2025,Salud,global
+México,2025-08-22 21:41:35.156321,2025,Agricultura,qilin
+Brasil,2025-08-25 14:20:08.762404,2025,Servicios profesionales,direwolf
+México,2025-08-26 09:47:17.432769,2025,Servicios profesionales,safepay
+México,2025-08-29 09:26:52.439501,2025,Manufactura,incransom
+Perú,2025-08-29 09:27:21.867127,2025,Finanzas y seguros,incransom
+Colombia,2025-08-30 18:44:04.567659,2025,Manufactura,desolator
+México,2025-08-30 22:49:06.274917,2025,Tecnología y telecomunicaciones,qilin
+Colombia,2025-09-01 11:16:12.499212,2025,Manufactura,desolator
+México,2025-09-01 17:51:30.096391,2025,Tecnología y telecomunicaciones,blacknevas
+Perú,2025-09-04 14:16:48.167576,2025,Tecnología y telecomunicaciones,lynx
+Brasil,2025-09-06 09:46:39.231014,2025,Salud,killsec
+Colombia,2025-09-06 11:51:34.404117,2025,Salud,killsec
+Perú,2025-09-06 12:46:37.376424,2025,Salud,killsec
+Argentina,2025-09-06 17:12:20.906306,2025,Turismo y entretenimiento,beast
+Chile,2025-09-08 15:10:19.108976,2025,Tecnología y telecomunicaciones,alphalocker
+Chile,2025-09-09 15:54:52.167051,2025,Educación,thegentlemen
+México,2025-09-09 15:58:34.837907,2025,Manufactura,thegentlemen
+Argentina,2025-09-09 15:59:22.839961,2025,Manufactura,thegentlemen
+Colombia,2025-09-09 16:01:36.568449,2025,Manufactura,thegentlemen
+Colombia,2025-09-09 16:03:12.041367,2025,Servicios profesionales,thegentlemen
+México,2025-09-09 16:04:46.386566,2025,Salud,thegentlemen
+Uruguay,2025-09-09 16:05:36.684498,2025,Educación,thegentlemen
+Argentina,2025-09-09 16:06:26.434247,2025,Educación,thegentlemen
+México,2025-09-16 15:48:42.353659,2025,Tecnología y telecomunicaciones,lunalock
+México,2025-09-16 19:36:53.067569,2025,Otros servicios,alphalocker
+Colombia,2025-09-17 16:52:23.446790,2025,Salud,thegentlemen
+Chile,2025-09-24 17:12:15.249112,2025,Servicios profesionales,qilin
+Brasil,2025-09-24 23:49:42.754308,2025,Manufactura,ciphbit
+Brasil,2025-09-25 08:29:03.538382,2025,Comercio,spacebears
+Colombia,2025-09-25 12:51:45.396283,2025,Manufactura,qilin
+Argentina,2025-09-26 05:44:02.299410,2025,Salud,spacebears
+Brasil,2025-09-29 11:20:10.940180,2025,Comercio,alphalocker
+México,2025-09-29 13:53:38.132195,2025,Servicios profesionales,incransom
+Brasil,2025-10-01 12:53:58.462395,2025,Desconocido,gunra
+México,2025-10-03 06:52:58.860938,2025,Agricultura,spacebears
+Uruguay,2025-10-03 09:12:18.989659,2025,Finanzas y seguros,crypto24
+México,2025-10-03 15:41:21.840388,2025,Transporte y logística,shinyhunters
+Argentina,2025-10-04 09:41:59.050288,2025,Transporte y logística,thegentlemen
+Argentina,2025-10-04 12:12:54.670650,2025,Manufactura,beast
+Brasil,2025-10-05 12:13:57.777987,2025,Manufactura,incransom
+México,2025-10-05 20:17:29.587298,2025,Tecnología y telecomunicaciones,nova
+Argentina,2025-10-07 21:58:38.809708,2025,Finanzas y seguros,thegentlemen
+Colombia,2025-10-08 15:20:44.147941,2025,Energía,sinobi
+México,2025-10-10 03:40:36.562718,2025,Tecnología y telecomunicaciones,blackshrantac
+Argentina,2025-10-10 21:13:57.470246,2025,Turismo y entretenimiento,safepay
+Argentina,2025-10-12 16:08:45.904277,2025,Gobierno,nova
+Argentina,2025-10-12 20:43:38.123572,2025,Salud,sinobi
+Brasil,2025-10-13 19:48:39.336388,2025,Manufactura,alphalocker
+Argentina,2025-10-14 18:09:36.373312,2025,Salud,qilin
+Colombia,2025-10-14 20:20:24.971796,2025,Transporte y logística,qilin
+Colombia,2025-10-14 21:47:52.287279,2025,Agricultura,qilin
+Brasil,2025-10-15 07:46:28.658376,2025,Salud,sarcoma
+Chile,2025-10-15 13:51:26.006711,2025,Turismo y entretenimiento,qilin
+Perú,2025-10-18 21:12:50.200106,2025,Manufactura,radar
+México,2025-10-19 16:10:30.636141,2025,Salud,qilin
+Brasil,2025-10-21 09:44:31.225106,2025,Tecnología y telecomunicaciones,nova
+México,2025-10-22 22:08:30.612942,2025,Manufactura,qilin
+Brasil,2025-10-23 19:15:52.543200,2025,Educación,tengu
+Brasil,2025-10-24 10:16:01.347170,2025,Servicios profesionales,beast
+Brasil,2025-10-27 10:19:51.799622,2025,Energía,beast
+Argentina,2025-10-27 11:54:52.122839,2025,Salud,dragonforce
+Colombia,2025-10-27 20:46:44.411216,2025,Comercio,stormous
+Brasil,2025-10-29 06:47:50.523690,2025,Transporte y logística,nightspire
+Argentina,2025-10-30 17:13:26.485702,2025,Comercio,blacknevas
+México,2025-11-01 00:43:55.815067,2025,Gobierno,devman
+México,2025-11-03 13:41:11.537316,2025,Salud,incransom
+Colombia,2025-11-03 14:42:57.130733,2025,Manufactura,nightspire
+Brasil,2025-11-06 09:40:55.681920,2025,Agricultura,nightspire
+México,2025-11-06 11:50:48.182975,2025,Finanzas y seguros,qilin
+Brasil,2025-11-09 13:08:19.179050,2025,Manufactura,beast
+Perú,2025-11-09 19:46:47.791577,2025,Salud,nightspire
+México,2025-11-09 19:48:04.095562,2025,Agricultura,nightspire
+Colombia,2025-11-11 13:19:58.329159,2025,Gobierno,kazu
+Colombia,2025-11-11 13:20:23.521175,2025,Gobierno,kazu
+Argentina,2025-11-12 12:51:57.995431,2025,Transporte y logística,incransom
+Argentina,2025-11-13 00:51:34.760322,2025,Comercio,dragonforce
+Perú,2025-11-13 01:44:54.410750,2025,Manufactura,blackshrantac
+México,2025-11-13 14:18:54.055661,2025,Educación,coinbasecartel
+México,2025-11-13 16:46:31.313080,2025,Manufactura,qilin
+México,2025-11-15 15:34:31.375893,2025,Manufactura,nova
+Brasil,2025-11-15 15:38:20.803268,2025,Salud,nova
+Brasil,2025-11-17 16:13:25.437331,2025,Energía,everest
+Brasil,2025-11-17 19:12:55.467427,2025,Energía,everest
+Colombia,2025-11-18 21:14:39.454891,2025,Agricultura,safepay
+Brasil,2025-11-20 22:44:46.643623,2025,Tecnología y telecomunicaciones,coinbasecartel
+Perú,2025-11-21 09:12:23.473473,2025,Gobierno,blackshrantac
+México,2025-11-21 12:55:49.419386,2025,Agricultura,clop
+Uruguay,2025-11-21 16:43:19.264677,2025,Finanzas y seguros,ransomhouse
+Colombia,2025-11-21 17:35:57.314442,2025,Energía,clop
+Brasil,2025-11-22 12:50:59.854836,2025,Tecnología y telecomunicaciones,dragonforce
+Argentina,2025-11-22 18:59:18.811731,2025,Agricultura,dragonforce
+Brasil,2025-11-22 20:11:47.978047,2025,Manufactura,worldleaks
+México,2025-11-23 17:18:23.468797,2025,Turismo y entretenimiento,tengu
+México,2025-11-23 18:46:02.450980,2025,Tecnología y telecomunicaciones,qilin
+Ecuador,2025-11-25 03:15:50.934274,2025,Energía,thegentlemen
+Argentina,2025-11-26 17:17:09.452609,2025,Energía,direwolf
+Brasil,2025-11-26 17:18:02.619414,2025,Transporte y logística,direwolf
+Brasil,2025-11-26 17:18:40.825532,2025,Transporte y logística,direwolf
+México,2025-11-26 19:43:32.284818,2025,Educación,qilin
+Colombia,2025-11-27 04:22:23.600544,2025,Gobierno,killsec
+Argentina,2025-11-29 20:08:51.830421,2025,Servicios profesionales,qilin
+Brasil,2025-11-30 17:57:30.737603,2025,Servicios profesionales,medusa
+Brasil,2025-11-30 17:57:47.555747,2025,Educación,medusa
+Argentina,2025-12-01 18:14:38.933212,2025,Manufactura,qilin
+Brasil,2025-12-04 01:53:41.380830,2025,Salud,nova
+Brasil,2025-12-07 10:17:32.664598,2025,Servicios profesionales,lockbit5
+Brasil,2025-12-07 10:20:54.539960,2025,Salud,lockbit5
+México,2025-12-07 10:21:30.098135,2025,Manufactura,lockbit5
+Brasil,2025-12-07 10:25:06.880567,2025,Servicios profesionales,lockbit5
+México,2025-12-07 10:26:09.676855,2025,Manufactura,lockbit5
+Argentina,2025-12-07 10:26:24.570095,2025,Transporte y logística,lockbit5
+Brasil,2025-12-08 07:15:49.537429,2025,Agricultura,worldleaks
+Brasil,2025-12-08 07:16:30.496032,2025,Energía,worldleaks
+Colombia,2025-12-08 18:49:54.705470,2025,Otros servicios,stormous
+Brasil,2025-12-09 08:55:06.622864,2025,Agricultura,worldleaks
+Argentina,2025-12-09 18:38:26.207637,2025,Turismo y entretenimiento,qilin
+Brasil,2025-12-09 18:40:27.547820,2025,Agricultura,qilin
+Uruguay,2025-12-09 23:50:01.856027,2025,Agricultura,qilin
+Perú,2025-12-10 05:47:21.787357,2025,Agricultura,qilin
+Argentina,2025-12-10 05:49:10.962787,2025,Manufactura,qilin
+Brasil,2025-12-11 09:18:38.864169,2025,Finanzas y seguros,devman
+Chile,2025-12-12 22:49:04.247176,2025,Transporte y logística,minteye
+México,2025-12-13 15:44:14.558843,2025,Educación,qilin
+Brasil,2025-12-14 01:48:35.173311,2025,Finanzas y seguros,devman
+Argentina,2025-12-14 20:38:26.660790,2025,Energía,safepay
+Brasil,2025-12-15 03:19:33.578201,2025,Gobierno,killsec
+Brasil,2025-12-15 06:45:59.177430,2025,Salud,ransomhouse
+México,2025-12-15 18:43:07.351048,2025,Transporte y logística,qilin
+Argentina,2025-12-17 07:19:21.079877,2025,Comercio,qilin
+Colombia,2025-12-17 20:27:13.908510,2025,Servicios profesionales,safepay
+Chile,2025-12-18 10:23:12.313776,2025,Salud,devman
+Argentina,2025-12-19 11:29:37.258303,2025,Turismo y entretenimiento,qilin
+Argentina,2025-12-19 15:11:17.140096,2025,Agricultura,lockbit5
+Argentina,2025-12-19 17:54:21.134004,2025,Servicios profesionales,qilin
+Perú,2025-12-20 16:54:55.566383,2025,Tecnología y telecomunicaciones,qilin
+Brasil,2025-12-22 12:29:30.540155,2025,Educación,lockbit5
+Brasil,2025-12-22 14:20:00.583477,2025,Agricultura,ransomhouse
+México,2025-12-22 17:59:27.748849,2025,Otros servicios,qilin
+Chile,2025-12-22 22:50:06.873101,2025,Salud,devman
+Brasil,2025-12-23 15:17:32.950095,2025,Tecnología y telecomunicaciones,nova
+Perú,2025-12-23 17:41:33.666600,2025,Agricultura,blackshrantac
+Brasil,2025-12-24 10:00:24.389706,2025,Tecnología y telecomunicaciones,thegentlemen
+Brasil,2025-12-24 10:01:12.281881,2025,Salud,thegentlemen
+Brasil,2025-12-24 10:02:26.915772,2025,Agricultura,thegentlemen
+Brasil,2025-12-24 10:03:03.289610,2025,Agricultura,thegentlemen
+Argentina,2025-12-24 21:21:49.788161,2025,Manufactura,safepay
+Argentina,2025-12-24 21:22:59.377353,2025,Turismo y entretenimiento,safepay
+México,2025-12-26 15:20:09.636311,2025,Manufactura,lockbit5
+Brasil,2025-12-26 15:30:02.567532,2025,Educación,lockbit5
+México,2025-12-26 15:31:49.644372,2025,Turismo y entretenimiento,lockbit5
+Brasil,2025-12-26 15:44:41.539930,2025,Tecnología y telecomunicaciones,lockbit5
+Argentina,2025-12-26 15:45:14.192145,2025,Educación,lockbit5
+México,2025-12-26 15:48:03.380143,2025,Tecnología y telecomunicaciones,lockbit5
+México,2025-12-27 15:43:18.955254,2025,Salud,dragonforce
+Perú,2025-12-29 19:53:37.556857,2025,Agricultura,lockbit5
+Argentina,2025-12-29 20:11:00.068651,2025,Salud,safepay
+Brasil,2025-12-30 18:51:44.501117,2025,Manufactura,thegentlemen
+Brasil,2025-12-31 17:17:27.545818,2025,Comercio,lockbit5
+México,2026-01-02 19:06:54.344956,2026,Salud,qilin
+Colombia,2026-01-05 16:27:06.698442,2026,Agricultura,lynx
+México,2026-01-06 12:05:28.592293,2026,Gobierno,tengu
+Perú,2026-01-08 02:51:23.615609,2026,Gobierno,blackshrantac
+Brasil,2026-01-08 19:12:15.072831,2026,Educación,vect
+Perú,2026-01-11 13:46:42.658104,2026,Educación,qilin
+Brasil,2026-01-12 18:58:24.430836,2026,Energía,devman
+Chile,2026-01-14 14:40:19.489378,2026,Energía,anubis
+Colombia,2026-01-16 12:12:08.490548,2026,Agricultura,tengu
+Ecuador,2026-01-16 20:01:04.567812,2026,Manufactura,tengu
+México,2026-01-17 06:59:20.426892,2026,Salud,qilin
+Brasil,2026-01-18 21:06:31.430647,2026,Manufactura,sinobi
+Brasil,2026-01-20 17:33:34.294125,2026,Educación,thegentlemen
+Colombia,2026-01-20 19:11:05.503725,2026,Finanzas y seguros,thegentlemen
+Brasil,2026-01-20 23:01:55.916301,2026,Comercio,devman
+Brasil,2026-01-21 00:27:16.224599,2026,Salud,thegentlemen
+México,2026-01-21 00:28:27.283573,2026,Turismo y entretenimiento,thegentlemen
+México,2026-01-21 13:48:01.655038,2026,Gobierno,lockbit5
+Brasil,2026-01-21 13:49:32.381973,2026,Servicios profesionales,lockbit5
+México,2026-01-21 18:56:53.405109,2026,Servicios profesionales,qilin
+Argentina,2026-01-22 17:03:26.321195,2026,Finanzas y seguros,qilin
+Brasil,2026-01-23 12:07:44.794365,2026,Servicios profesionales,incransom
+Argentina,2026-01-24 20:13:04.771975,2026,Manufactura,qilin
+Argentina,2026-01-24 20:20:15.799415,2026,Gobierno,safepay
+Colombia,2026-01-26 13:37:22.733984,2026,Manufactura,tengu
+Chile,2026-01-28 19:11:58.421852,2026,Agricultura,qilin
+México,2026-01-29 12:40:04.948250,2026,Turismo y entretenimiento,morpheus
+Brasil,2026-01-30 07:39:02.239291,2026,Servicios profesionales,incransom
+Brasil,2026-01-31 05:39:58.588782,2026,Tecnología y telecomunicaciones,coinbasecartel
+Chile,2026-02-02 16:05:43.776181,2026,Energía,incransom
+México,2026-02-02 18:12:38.073414,2026,Comercio,qilin
+Argentina,2026-02-04 06:30:58.583096,2026,Comercio,qilin
+Brasil,2026-02-07 20:19:17.302321,2026,Manufactura,lockbit5
+Brasil,2026-02-07 20:19:50.969212,2026,Tecnología y telecomunicaciones,lockbit5
+Brasil,2026-02-07 20:20:25.186308,2026,Servicios profesionales,lockbit5
+Brasil,2026-02-07 20:20:59.357706,2026,Servicios profesionales,lockbit5
+México,2026-02-07 20:22:08.507695,2026,Finanzas y seguros,lockbit5
+México,2026-02-07 20:22:42.516317,2026,Manufactura,lockbit5
+Brasil,2026-02-07 20:45:22.299391,2026,Servicios profesionales,clop
+Brasil,2026-02-07 21:23:12.716055,2026,Servicios profesionales,insomnia
+México,2026-02-07 21:57:52.521091,2026,Gobierno,qilin
+México,2026-02-08 06:36:02.708042,2026,Servicios profesionales,thegentlemen
+Brasil,2026-02-09 16:19:10.205847,2026,Salud,beast
+Colombia,2026-02-10 08:39:01.875018,2026,Servicios profesionales,thegentlemen
+México,2026-02-10 11:42:36.509919,2026,Salud,worldleaks
+México,2026-02-10 14:32:42.007497,2026,Gobierno,tengu
+Brasil,2026-02-10 16:03:52.657778,2026,Educación,thegentlemen
+Brasil,2026-02-10 16:05:17.857639,2026,Manufactura,thegentlemen
+Brasil,2026-02-10 16:09:32.497143,2026,Educación,thegentlemen
+Chile,2026-02-10 16:10:58.127119,2026,Gobierno,thegentlemen
+Chile,2026-02-12 07:40:30.437716,2026,Comercio,qilin
+Chile,2026-02-12 09:13:03.198241,2026,Tecnología y telecomunicaciones,qilin
+Colombia,2026-02-14 11:06:56.681263,2026,Servicios profesionales,lockbit5
+Chile,2026-02-14 11:07:53.833697,2026,Manufactura,lockbit5
+Brasil,2026-02-14 15:08:20.490059,2026,Manufactura,nightspire
+Brasil,2026-02-16 18:02:39.303190,2026,Servicios profesionales,spacebears
+México,2026-02-17 14:22:26.798084,2026,Servicios profesionales,payload
+Chile,2026-02-19 09:07:50.841133,2026,Agricultura,qilin
+Brasil,2026-02-19 17:41:11.040685,2026,Manufactura,nightspire
+Chile,2026-02-20 15:37:52.296701,2026,Transporte y logística,lynx
+México,2026-02-21 15:17:48.769935,2026,Energía,qilin
+Argentina,2026-02-21 19:16:17.480258,2026,Comercio,thegentlemen
+Brasil,2026-02-21 19:18:43.975543,2026,Agricultura,thegentlemen
+Chile,2026-02-23 13:12:04.377192,2026,Tecnología y telecomunicaciones,lockbit5
+Colombia,2026-02-23 13:18:25.221508,2026,Transporte y logística,lockbit5
+Colombia,2026-02-24 09:12:42.585908,2026,Manufactura,qilin
+Brasil,2026-02-24 23:02:09.203939,2026,Servicios profesionales,vect
+Ecuador,2026-02-24 23:03:20.049706,2026,Finanzas y seguros,vect
+Brasil,2026-02-24 23:03:42.868725,2026,Manufactura,vect
+Brasil,2026-02-24 23:04:28.264242,2026,Tecnología y telecomunicaciones,vect
+Brasil,2026-02-25 15:52:18.040431,2026,Servicios profesionales,vect
+Colombia,2026-02-25 15:52:41.052786,2026,Agricultura,vect
+Perú,2026-02-26 17:51:06.923380,2026,Servicios profesionales,qilin
+Brasil,2026-02-26 19:10:12.395631,2026,Educación,thegentlemen
+Brasil,2026-02-27 09:31:05.955219,2026,Transporte y logística,incransom
+Brasil,2026-02-27 14:42:17.127939,2026,Gobierno,thegentlemen
+Brasil,2026-03-01 13:57:50.608142,2026,Agricultura,lockbit5
+Brasil,2026-03-02 08:58:43.714879,2026,Educación,dragonforce
+México,2026-03-02 09:39:07.795704,2026,Servicios profesionales,qilin
+Perú,2026-03-04 01:30:44.442100,2026,Energía,vect
+Brasil,2026-03-05 13:23:30.414299,2026,Agricultura,coinbasecartel
+Colombia,2026-03-06 19:58:17.342671,2026,Transporte y logística,thegentlemen
+Colombia,2026-03-07 18:15:36.098195,2026,Manufactura,qilin
+Perú,2026-03-09 19:36:43.619146,2026,Agricultura,thegentlemen
+Brasil,2026-03-11 10:06:06.499559,2026,Agricultura,coinbasecartel
+Argentina,2026-03-11 14:33:18.479146,2026,Manufactura,qilin
+Brasil,2026-03-11 22:17:52.410155,2026,Comercio,qilin
+México,2026-03-12 14:17:18.789021,2026,Servicios profesionales,akira
+Chile,2026-03-16 12:32:09.173322,2026,Gobierno,thegentlemen
+Brasil,2026-03-17 22:45:01.128152,2026,Salud,killsec
+Colombia,2026-03-18 09:32:55.922323,2026,Servicios profesionales,thegentlemen
+Colombia,2026-03-19 13:42:29.998739,2026,Gobierno,qilin
+México,2026-03-19 21:04:56.957439,2026,Servicios profesionales,payload
+Perú,2026-03-21 20:17:14.029224,2026,Finanzas y seguros,qilin
+Perú,2026-03-23 14:38:42.886743,2026,Servicios profesionales,thegentlemen
+Brasil,2026-03-23 14:40:07.389580,2026,Manufactura,thegentlemen
+Brasil,2026-03-23 19:56:04.061023,2026,Agricultura,exitium
+Argentina,2026-03-24 08:48:37.748276,2026,Servicios profesionales,crypto24
+Chile,2026-03-26 07:59:43.370068,2026,Turismo y entretenimiento,qilin
+Argentina,2026-03-28 18:58:08.679269,2026,Manufactura,qilin
+Brasil,2026-03-29 22:33:29.459689,2026,Comercio,nova
+Brasil,2026-03-30 00:50:47.945996,2026,Tecnología y telecomunicaciones,alp-001
+Brasil,2026-03-30 07:21:39.581982,2026,Educación,lockbit5
+Brasil,2026-03-30 07:22:14.400848,2026,Educación,lockbit5
+Brasil,2026-03-30 07:22:49.090119,2026,Educación,lockbit5
+Colombia,2026-03-30 07:23:25.505920,2026,Manufactura,lockbit5
+México,2026-03-30 07:26:32.553702,2026,Servicios profesionales,lockbit5
+México,2026-03-30 07:27:06.846610,2026,Comercio,lockbit5
+Brasil,2026-03-30 07:32:42.911881,2026,Manufactura,lockbit5
+Brasil,2026-03-30 07:33:17.907025,2026,Servicios profesionales,lockbit5
+México,2026-03-30 07:39:01.411026,2026,Manufactura,lockbit5
+México,2026-04-02 13:58:01.172527,2026,Manufactura,crypto24
+México,2026-04-03 20:32:36.141347,2026,Energía,krybit
+México,2026-04-06 14:09:01.045169,2026,Servicios profesionales,nova
+Argentina,2026-04-08 15:29:24.140782,2026,Salud,thegentlemen
+México,2026-04-08 15:29:49.850979,2026,Finanzas y seguros,thegentlemen
+México,2026-04-08 15:33:30.167369,2026,Salud,thegentlemen
+México,2026-04-08 15:35:08.567108,2026,Manufactura,thegentlemen
+Brasil,2026-04-08 16:29:53.738447,2026,Servicios profesionales,gunra
+Argentina,2026-04-08 16:30:38.717190,2026,Manufactura,gunra
+Brasil,2026-04-08 17:20:31.485679,2026,Agricultura,coinbasecartel
+Brasil,2026-04-08 18:55:39.039991,2026,Transporte y logística,coinbasecartel
+Argentina,2026-04-09 15:16:35.371551,2026,Manufactura,timc
+Chile,2026-04-10 20:59:54.366460,2026,Transporte y logística,qilin
+Chile,2026-04-13 18:34:54.358124,2026,Agricultura,qilin
+Colombia,2026-04-13 18:35:31.922799,2026,Comercio,qilin
+México,2026-04-14 03:13:42.574623,2026,Servicios profesionales,lamashtu
+México,2026-04-14 10:46:27.234995,2026,Salud,lockbit5
+Perú,2026-04-14 10:48:12.060390,2026,Gobierno,lockbit5
+Brasil,2026-04-14 11:01:28.034548,2026,Manufactura,lockbit5
+Brasil,2026-04-14 13:00:37.396562,2026,Servicios profesionales,dragonforce
+Brasil,2026-04-14 14:34:18.238952,2026,Servicios profesionales,krybit
+México,2026-04-14 14:36:17.957505,2026,Servicios profesionales,krybit
+México,2026-04-14 17:35:51.993904,2026,Transporte y logística,nightspire
+Argentina,2026-04-15 12:03:39.340762,2026,Manufactura,akira
+Ecuador,2026-04-15 13:41:17.779451,2026,Gobierno,coinbasecartel
+Argentina,2026-04-17 16:28:13.516624,2026,Comercio,safepay
+Brasil,2026-04-19 17:01:43.061636,2026,Salud,thegentlemen
+Ecuador,2026-04-19 17:02:33.278555,2026,Agricultura,thegentlemen
+Brasil,2026-04-19 17:04:09.879745,2026,Salud,thegentlemen
+Colombia,2026-04-19 17:05:21.890591,2026,Turismo y entretenimiento,thegentlemen
+Brasil,2026-04-19 17:06:10.968028,2026,Servicios profesionales,thegentlemen
+Colombia,2026-04-20 13:41:39.010359,2026,Salud,qilin
+Perú,2026-04-23 09:55:35.000167,2026,Energía,coinbasecartel
+Brasil,2026-04-23 09:57:49.572651,2026,Tecnología y telecomunicaciones,coinbasecartel
+Uruguay,2026-04-23 18:05:05.016597,2026,Servicios profesionales,payload
+México,2026-04-24 17:14:40.966422,2026,Otros servicios,qilin
+Argentina,2026-04-25 14:47:30.926310,2026,Agricultura,qilin
+Brasil,2026-04-26 09:55:26.020219,2026,Transporte y logística,lockbit5
+Colombia,2026-04-26 15:52:02.120892,2026,Gobierno,thegentlemen
+México,2026-04-27 16:37:28.109633,2026,Servicios profesionales,apt73
+Colombia,2026-04-27 16:38:38.163960,2026,Agricultura,apt73
+Colombia,2026-04-27 16:41:09.841645,2026,Energía,apt73
+Chile,2026-04-27 16:45:11.442438,2026,Tecnología y telecomunicaciones,apt73
+Perú,2026-04-27 16:47:20.684403,2026,Gobierno,apt73
+México,2026-04-27 16:49:29.835268,2026,Energía,apt73
+Brasil,2026-04-27 16:50:47.355449,2026,Gobierno,apt73
+Brasil,2026-04-27 16:51:44.701460,2026,Tecnología y telecomunicaciones,apt73
+Perú,2026-04-27 16:52:21.870861,2026,Servicios profesionales,apt73
+Brasil,2026-04-28 09:50:50.008704,2026,Transporte y logística,worldleaks
+México,2026-04-28 09:51:06.647349,2026,Manufactura,worldleaks
+México,2026-04-30 00:55:58.307980,2026,Energía,payoutsking
+Colombia,2026-04-30 06:55:09.306488,2026,Otros servicios,qilin
+Colombia,2026-05-01 16:50:29.237065,2026,Servicios profesionales,fulcrumsec
+México,2026-05-01 16:51:31.181818,2026,Tecnología y telecomunicaciones,fulcrumsec
+Brasil,2026-05-02 08:48:07.196957,2026,Servicios profesionales,blackwater
+México,2026-05-03 01:59:32.637192,2026,Comercio,stormous
+México,2026-05-04 17:51:21.145196,2026,Turismo y entretenimiento,chaos
+Colombia,2026-05-04 17:56:12.570223,2026,Manufactura,qilin
+México,2026-05-05 01:53:55.943892,2026,Servicios profesionales,incransom
+Colombia,2026-05-05 06:26:21.969208,2026,Finanzas y seguros,shinyhunters
+Brasil,2026-05-05 20:30:52.137892,2026,Agricultura,medusalocker
+Brasil,2026-05-05 20:35:24.179554,2026,Comercio,medusalocker
+Perú,2026-05-06 10:07:10.014271,2026,Finanzas y seguros,thegentlemen
+Argentina,2026-05-06 10:07:45.919130,2026,Manufactura,thegentlemen
+Brasil,2026-05-06 10:08:31.479229,2026,Educación,thegentlemen
+México,2026-05-06 13:33:45.837802,2026,Desconocido,thegentlemen
+Brasil,2026-05-06 19:23:52.289352,2026,Manufactura,qilin
+Perú,2026-05-08 07:57:05.059121,2026,Tecnología y telecomunicaciones,nova
+Chile,2026-05-08 18:45:21.283146,2026,Tecnología y telecomunicaciones,qilin
+Argentina,2026-05-08 18:48:26.436463,2026,Transporte y logística,qilin
+México,2026-05-08 18:48:52.797533,2026,Servicios profesionales,qilin
+México,2026-05-11 16:53:30.686726,2026,Tecnología y telecomunicaciones,lamashtu
+México,2026-05-11 16:53:57.354081,2026,Salud,lamashtu
+México,2026-05-12 05:50:57.155617,2026,Otros servicios,bravox
+Argentina,2026-05-13 14:21:06.621728,2026,Tecnología y telecomunicaciones,coinbasecartel
+México,2026-05-15 10:52:58.184751,2026,Servicios profesionales,thegentlemen
+Brasil,2026-05-15 10:53:11.147978,2026,Manufactura,thegentlemen
+Argentina,2026-05-16 17:54:10.413241,2026,Salud,qilin
+Chile,2026-05-17 08:24:09.342290,2026,Agricultura,qilin
+México,2026-05-18 18:00:00.208477,2026,Desconocido,titan
+Argentina,2026-05-20 14:54:53.920502,2026,Agricultura,qilin
+Ecuador,2026-05-21 09:53:23.408494,2026,Agricultura,thegentlemen
+Argentina,2026-05-21 16:22:34.651196,2026,Agricultura,apt73
+México,2026-05-22 14:20:40.658584,2026,Salud,apt73
+Argentina,2026-05-24 09:01:46.838660,2026,Salud,thegentlemen
+Brasil,2026-05-24 19:54:20.921810,2026,Gobierno,nova
+México,2026-05-27 15:25:52.429773,2026,Desconocido,m3rx
+México,2026-05-27 20:53:58.739868,2026,Manufactura,krybit
+Brasil,2026-05-28 09:04:35.858766,2026,Servicios profesionales,0day syndicate
+México,2026-05-28 18:54:29.470449,2026,Comercio,thegentlemen
+México,2026-05-28 18:54:43.167108,2026,Manufactura,thegentlemen
+Colombia,2026-05-29 01:52:24.132272,2026,Finanzas y seguros,everest
+Brasil,2026-05-30 12:22:31.323054,2026,Tecnología y telecomunicaciones,nova
+Brasil,2026-05-31 22:20:55.989247,2026,Manufactura,bravox
+Chile,2026-06-02 08:57:36.360516,2026,Salud,qilin
+México,2026-06-03 00:26:52.279558,2026,Finanzas y seguros,killsec
+Brasil,2026-06-03 09:08:45.074913,2026,Agricultura,qilin
+México,2026-06-03 17:53:14.042182,2026,Agricultura,dragonforce
+Brasil,2026-06-04 05:30:53.759186,2026,Manufactura,spacebears
+Brasil,2026-06-05 21:22:10.387346,2026,Servicios profesionales,krybit
+Argentina,2026-06-08 09:57:50.721519,2026,Educación,thegentlemen
+México,2026-06-10 17:23:12.098659,2026,Desconocido,krybit
+México,2026-06-10 22:54:01.932171,2026,Servicios profesionales,qilin
+Brasil,2026-06-11 07:10:23.467422,2026,Comercio,lockbit5
+Uruguay,2026-06-11 07:15:26.660902,2026,Comercio,lockbit5
+Brasil,2026-06-11 07:16:18.170485,2026,Servicios profesionales,lockbit5
+México,2026-06-11 07:18:28.298326,2026,Desconocido,lockbit5
+Brasil,2026-06-11 07:20:33.470052,2026,Servicios profesionales,lockbit5
+Brasil,2026-06-11 07:20:59.134010,2026,Servicios profesionales,lockbit5
+Perú,2026-06-11 07:21:49.466868,2026,Manufactura,lockbit5
+Brasil,2026-06-11 17:28:15.062534,2026,Manufactura,thegentlemen
+Argentina,2026-06-11 18:23:35.535908,2026,Servicios profesionales,m3rx
+Brasil,2026-06-12 01:22:46.216623,2026,Salud,direwolf
+Uruguay,2026-06-12 12:53:54.909138,2026,Servicios profesionales,gunra
+Brasil,2026-06-12 12:54:16.268057,2026,Transporte y logística,gunra
+México,2026-06-12 20:01:25.901167,2026,Agricultura,threeam
+Brasil,2026-06-12 20:03:53.992970,2026,Servicios profesionales,threeam
+Argentina,2026-06-12 20:04:24.305542,2026,Agricultura,threeam
+Argentina,2026-06-12 20:05:28.027037,2026,Salud,threeam
+Argentina,2026-06-15 12:57:50.208980,2026,Agricultura,thegentlemen
+Chile,2026-06-15 13:03:07.300410,2026,Servicios profesionales,thegentlemen
+México,2026-06-15 17:23:54.677984,2026,Servicios profesionales,qilin
+Perú,2026-06-16 10:54:26.592470,2026,Energía,nova
+Argentina,2026-06-16 17:25:07.328037,2026,Manufactura,ransomhouse
+Brasil,2026-06-17 05:59:15.690549,2026,Servicios profesionales,spacebears
+Brasil,2026-06-17 11:59:58.606716,2026,Servicios profesionales,spacebears
+Chile,2026-06-18 16:55:12.822076,2026,Servicios profesionales,qilin
+Brasil,2026-06-19 21:00:25.755625,2026,Finanzas y seguros,krybit
+Brasil,2026-06-19 21:00:59.986950,2026,Servicios profesionales,krybit
+México,2026-06-20 08:52:57.264293,2026,Comercio,thegentlemen
+Brasil,2026-06-20 09:21:35.745430,2026,Gobierno,lockbit5
+Colombia,2026-06-20 09:22:06.293310,2026,Salud,lockbit5
+México,2026-06-20 09:25:34.676153,2026,Servicios profesionales,lockbit5
+México,2026-06-20 09:26:06.456483,2026,Gobierno,lockbit5
+Colombia,2026-06-20 09:30:15.806310,2026,Turismo y entretenimiento,lockbit5
+Brasil,2026-06-20 09:32:48.699489,2026,Comercio,lockbit5
+Brasil,2026-06-20 15:06:15.035762,2026,Educación,payload
+Brasil,2026-06-20 15:09:51.751026,2026,Manufactura,worldleaks
+México,2026-06-21 12:37:29.600840,2026,Desconocido,incransom
+Perú,2026-06-23 06:21:35.978085,2026,Comercio,aurora
+Brasil,2026-06-23 12:50:55.577490,2026,Gobierno,apt73
+Colombia,2026-06-23 16:01:37.312347,2026,Tecnología y telecomunicaciones,nova
+Brasil,2026-06-23 23:20:59.355614,2026,Tecnología y telecomunicaciones,bravox
+Argentina,2026-06-24 11:54:00.788637,2026,Desconocido,nova
+Perú,2026-06-24 12:28:19.576153,2026,Transporte y logística,nova
+México,2026-06-24 18:55:05.640602,2026,Comercio,stormous
+Perú,2026-06-25 12:25:02.604127,2026,Educación,krybit
+Chile,2026-06-26 08:50:06.359541,2026,Tecnología y telecomunicaciones,ailock
+México,2026-06-28 18:55:03.421870,2026,Manufactura,krybit
+México,2026-06-28 19:30:19.873221,2026,Desconocido,threeam
+Argentina,2026-06-29 12:26:32.140162,2026,Otros servicios,incransom
+Brasil,2026-06-29 12:55:11.782077,2026,Agricultura,dragonforce
+Argentina,2026-06-29 15:59:35.129827,2026,Manufactura,qilin
+Uruguay,2026-06-30 12:24:42.449840,2026,Tecnología y telecomunicaciones,gunra
+Brasil,2026-06-30 16:50:32.430072,2026,Salud,braincipher
+Brasil,2026-07-01 22:33:59.107635,2026,Comercio,medusalocker
+Brasil,2026-07-02 14:01:26.350687,2026,Servicios profesionales,worldleaks
+Brasil,2026-07-02 16:21:57.139761,2026,Tecnología y telecomunicaciones,apt73
+Brasil,2026-07-02 16:28:50.505689,2026,Comercio,incransom
+Brasil,2026-07-02 16:31:11.857995,2026,Servicios profesionales,incransom
+Brasil,2026-07-02 16:55:44.978202,2026,Comercio,incransom
+México,2026-07-03 09:36:16.243098,2026,Desconocido,krybit
+Brasil,2026-07-03 14:20:33.846657,2026,Manufactura,blackfield
+Ecuador,2026-07-04 18:20:32.440887,2026,Desconocido,wallstreet
+Brasil,2026-07-06 06:43:31.097549,2026,Comercio,doommageddon
+Argentina,2026-07-06 10:51:46.101374,2026,Servicios profesionales,apt73
+México,2026-07-06 12:58:45.543635,2026,Servicios profesionales,qilin
+Brasil,2026-07-07 00:27:08.593691,2026,Tecnología y telecomunicaciones,incransom
+Argentina,2026-07-07 18:30:52.113340,2026,Tecnología y telecomunicaciones,thegentlemen
+México,2026-07-08 14:54:47.831602,2026,Comercio,krybit
+Brasil,2026-07-08 15:26:34.181642,2026,Desconocido,qilin
+México,2026-07-09 08:20:07.194384,2026,Manufactura,ailock
+Argentina,2026-07-10 12:32:07.869082,2026,Manufactura,qilin
+Brasil,2026-07-10 12:52:17.624479,2026,Comercio,deadlock
+Brasil,2026-07-10 13:03:08.413309,2026,Manufactura,deadlock
+México,2026-07-10 13:06:00.887109,2026,Servicios profesionales,deadlock
+Argentina,2026-07-10 13:08:35.128891,2026,Salud,deadlock
+Brasil,2026-07-10 13:09:41.919621,2026,Manufactura,deadlock
+México,2026-07-10 13:11:02.031925,2026,Manufactura,deadlock
+Argentina,2026-07-10 13:11:26.101012,2026,Servicios profesionales,deadlock
+Uruguay,2026-07-10 13:11:50.376076,2026,Transporte y logística,deadlock
+México,2026-07-10 13:13:03.243903,2026,Otros servicios,deadlock
+Argentina,2026-07-10 13:14:08.884362,2026,Agricultura,deadlock
+México,2026-07-10 13:26:34.704242,2026,Agricultura,qilin
+Colombia,2026-07-10 13:27:14.036134,2026,Comercio,qilin
+México,2026-07-11 07:22:06.470154,2026,Tecnología y telecomunicaciones,thegentlemen
+Argentina,2026-07-11 07:23:28.335752,2026,Comercio,thegentlemen
+Colombia,2026-07-12 22:22:32.308778,2026,Desconocido,anubis
+Argentina,2026-07-13 14:55:05.739884,2026,Servicios profesionales,dragonforce
+Colombia,2026-07-13 21:00:35.284876,2026,Transporte y logística,qilin
+México,2026-07-14 03:57:06.724334,2026,Servicios profesionales,qilin
+México,2026-07-14 09:24:51.535546,2026,Desconocido,dragonforce
+Colombia,2026-07-16 06:50:25.841019,2026,Educación,cmdorganization
+Brasil,2026-07-16 08:35:00.726173,2026,Tecnología y telecomunicaciones,settra
+México,2026-07-16 10:27:02.672669,2026,Comercio,dragonforce
+Argentina,2026-07-16 12:25:41.831076,2026,Finanzas y seguros,dragonforce
+Brasil,2026-07-16 16:01:00.064238,2026,Servicios profesionales,ransomhouse
+México,2026-07-17 00:30:15.591118,2026,Servicios profesionales,krybit
+Argentina,2026-07-17 16:57:50.608474,2026,Agricultura,qilin
+Argentina,2026-07-18 00:06:10.077194,2026,Comercio,qilin
+Brasil,2026-07-18 14:27:42.480518,2026,Tecnología y telecomunicaciones,nova
+Perú,2026-07-19 09:05:53.671412,2026,Agricultura,qilin
+Colombia,2026-07-19 10:13:12.774434,2026,Energía,thegentlemen
+Brasil,2026-07-19 18:07:22.814611,2026,Comercio,nova
+Argentina,2026-07-19 18:10:04.311486,2026,Desconocido,qilin
+Brasil,2026-07-19 18:10:55.886033,2026,Manufactura,qilin
+Brasil,2026-07-19 22:20:57.074650,2026,Salud,doommageddon
+Argentina,2026-07-20 15:02:47.582233,2026,Educación,nova
+Colombia,2026-07-21 09:08:32.255024,2026,Servicios profesionales,spacebears
+Argentina,2026-07-22 00:14:37.054785,2026,Tecnología y telecomunicaciones,nova
+Perú,2026-07-22 00:15:57.994425,2026,Tecnología y telecomunicaciones,nova
+Brasil,2026-07-22 16:08:36.690502,2026,Otros servicios,qilin
+Perú,2026-07-23 08:30:06.621184,2026,Finanzas y seguros,qilin
+México,2026-07-23 08:30:46.395186,2026,Manufactura,qilin
+Argentina,2026-07-23 15:13:27.008145,2026,Energía,thegentlemen
+Argentina,2026-07-24 10:37:25.468186,2026,Gobierno,qilin
+Brasil,2026-07-25 13:52:14.268636,2026,Energía,blackwater
+Chile,2026-07-25 17:53:36.640661,2026,Manufactura,deadlock
+Argentina,2026-07-25 17:54:58.623370,2026,Otros servicios,deadlock
+México,2026-07-25 18:05:58.220955,2026,Servicios profesionales,thegentlemen
+Brasil,2026-07-26 10:02:21.907447,2026,Otros servicios,arcusmedia
+México,2026-07-26 14:58:27.528259,2026,Servicios profesionales,qilin
+Brasil,2026-07-26 17:54:38.882083,2026,Salud,global secret group
+Brasil,2026-07-26 17:56:09.150350,2026,Energía,global secret group
+Argentina,2026-07-26 17:58:56.724222,2026,Turismo y entretenimiento,global secret group
+Chile,2026-07-27 04:20:39.367661,2026,Tecnología y telecomunicaciones,deadlock
+Colombia,2026-07-28 01:58:50.547575,2026,Manufactura,incransom
+México,2026-07-28 02:01:06.045495,2026,Manufactura,incransom
+Argentina,2026-07-28 10:01:53.210835,2026,Otros servicios,qilin
+Perú,2026-07-30 06:48:54.760138,2026,Manufactura,thegentlemen
+Ecuador,2026-07-30 07:57:52.197057,2026,Manufactura,qilin
+Chile,2026-07-30 07:59:05.404253,2026,Tecnología y telecomunicaciones,qilin
+México,2026-07-30 08:59:35.708539,2026,Servicios profesionales,qilin
+Colombia,2026-07-30 20:10:17.968658,2026,Energía,gammax
+Perú,2026-07-31 18:22:48.057795,2026,Gobierno,thegentlemen
+Brasil,2026-07-31 18:24:50.705229,2026,Gobierno,thegentlemen
+Brasil,2026-07-31 18:27:36.786543,2026,Servicios profesionales,thegentlemen
+Chile,2026-07-31 18:30:26.647907,2026,Otros servicios,thegentlemen
+México,2026-08-02 13:54:52.003719,2026,Comercio,krybit
+Brasil,2026-08-03 05:04:41.496467,2026,Otros servicios,lockbit5
+Argentina,2026-08-03 05:06:22.216787,2026,Manufactura,lockbit5
+Argentina,2026-08-04 00:24:30.100408,2026,Energía,incransom
+Brasil,2026-08-04 15:55:08.555930,2026,Tecnología y telecomunicaciones,orova
+Brasil,2026-08-04 17:57:57.390228,2026,Educación,krybit
+Brasil,2026-08-05 08:00:07.498173,2026,Tecnología y telecomunicaciones,spacebears
+México,2026-08-05 13:13:40.620466,2026,Salud,dark project
+Colombia,2026-08-05 13:16:35.428627,2026,Energía,everest
+Perú,2026-08-07 02:24:46.603215,2026,Otros servicios,krybit
+Argentina,2026-08-07 08:03:58.250053,2026,Manufactura,thegentlemen
+Brasil,2026-08-07 08:05:01.069792,2026,Gobierno,thegentlemen
+Brasil,2026-08-07 08:36:27.054028,2026,Tecnología y telecomunicaciones,l group
+México,2026-08-07 08:37:47.874371,2026,Comercio,l group
+Argentina,2026-08-07 08:39:00.072602,2026,Tecnología y telecomunicaciones,l group
+Argentina,2026-08-07 08:42:04.862564,2026,Gobierno,l group
+Brasil,2026-08-07 08:44:35.850350,2026,Educación,l group
+Brasil,2026-08-07 13:33:22.504123,2026,Manufactura,ransomhouse
+Perú,2026-08-09 10:59:54.521147,2026,Manufactura,qilin
+México,2026-08-09 13:31:33.331482,2026,Comercio,qilin
+Chile,2026-08-10 08:11:37.081413,2026,Servicios profesionales,thegentlemen
+Brasil,2026-08-10 21:56:37.691604,2026,Servicios profesionales,direwolf
+Argentina,2026-08-11 14:26:10.360391,2026,Servicios profesionales,krybit
+Chile,2026-08-12 14:44:20.562301,2026,Energía,majinahanashi
+Colombia,2026-08-12 14:48:38.030088,2026,Otros servicios,majinahanashi
+México,2026-08-12 15:36:06.084051,2026,Comercio,clop
+Perú,2026-08-12 15:40:47.054980,2026,Otros servicios,clop
+Brasil,2026-08-14 05:54:04.546003,2026,Tecnología y telecomunicaciones,thegentlemen
+Brasil,2026-08-14 05:55:07.339234,2026,Manufactura,thegentlemen
+México,2026-08-14 05:56:08.373319,2026,Comercio,thegentlemen
+Brasil,2026-08-14 07:56:05.374736,2026,Tecnología y telecomunicaciones,m3rx
+Argentina,2026-08-15 09:23:53.349188,2026,Servicios profesionales,blackwater
+Brasil,2026-08-15 12:50:32.297287,2026,Servicios profesionales,barracuda
+México,2026-08-15 15:30:23.599393,2026,Comercio,spacebears
+Chile,2026-08-15 19:00:56.324219,2026,Otros servicios,ms13089
+Brasil,2026-08-15 20:25:42.312616,2026,Tecnología y telecomunicaciones,direwolf
+Colombia,2026-08-16 08:48:20.066310,2026,Otros servicios,majinahanashi
+Ecuador,2026-08-16 15:27:38.044005,2026,Otros servicios,settra
+Chile,2026-08-16 18:58:03.050331,2026,Transporte y logística,qilin
+Brasil,2026-08-17 09:24:54.771469,2026,Desconocido,dragonforce
+Brasil,2026-08-18 07:51:43.694949,2026,Gobierno,emperador
+México,2026-08-19 08:15:55.565443,2026,Desconocido,threeam
+Uruguay,2026-08-19 09:31:14.402113,2026,Desconocido,qilin
+Argentina,2026-08-19 11:58:18.797613,2026,Comercio,krybit
+Perú,2026-08-19 12:27:32.146330,2026,Manufactura,qilin
+México,2026-08-19 12:28:10.564083,2026,Manufactura,qilin
+México,2026-08-21 02:26:56.908828,2026,Turismo y entretenimiento,direwolf
+México,2026-08-21 02:29:39.820450,2026,Tecnología y telecomunicaciones,direwolf
+México,2026-08-21 08:28:59.855519,2026,Turismo y entretenimiento,thegentlemen
+México,2026-08-21 12:56:53.309028,2026,Turismo y entretenimiento,qilin
+México,2026-08-21 14:56:15.304066,2026,Energía,qilin
+Argentina,2026-08-22 13:59:20.157772,2026,Transporte y logística,coinbasecartel
+Chile,2026-08-23 06:33:31.225474,2026,Manufactura,thegentlemen
+Chile,2026-08-23 06:33:51.356487,2026,Tecnología y telecomunicaciones,thegentlemen
+México,2026-08-23 08:07:31.820087,2026,Salud,kazu
+Brasil,2026-08-23 08:07:52.354916,2026,Salud,kazu
+México,2026-08-23 08:08:17.684979,2026,Salud,kazu
+Brasil,2026-08-23 08:09:40.026020,2026,Salud,kazu
+Argentina,2026-08-23 08:10:00.576388,2026,Salud,kazu
+Chile,2026-08-23 12:28:13.497606,2026,Tecnología y telecomunicaciones,qilin
+Perú,2026-08-23 16:20:54.578228,2026,Transporte y logística,killsec
+México,2026-08-24 13:20:21.987922,2026,Servicios profesionales,booba project
+Argentina,2026-08-24 16:24:19.790213,2026,Tecnología y telecomunicaciones,dragonforce
+Brasil,2026-08-24 16:25:11.243928,2026,Otros servicios,dragonforce
+Brasil,2026-08-26 15:27:22.502817,2026,Comercio,krybit
+Brasil,2026-08-26 15:28:34.431299,2026,Tecnología y telecomunicaciones,krybit
+Brasil,2026-08-26 15:31:09.292067,2026,Salud,krybit
+Chile,2026-08-26 15:35:01.951459,2026,Otros servicios,thegentlemen
+México,2026-08-26 15:35:23.807603,2026,Otros servicios,thegentlemen
+Brasil,2026-08-26 15:35:55.510205,2026,Manufactura,thegentlemen
+Argentina,2026-08-26 18:57:41.808519,2026,Salud,qilin
+México,2026-08-27 06:28:05.008284,2026,Agricultura,medusalocker
+Colombia,2026-08-27 11:50:22.360119,2026,Finanzas y seguros,auditteam
+Argentina,2026-08-27 11:59:03.157266,2026,Comercio,qilin
+Brasil,2026-08-28 11:36:16.139041,2026,Desconocido,unsafe
+México,2026-08-28 13:05:48.580373,2026,Manufactura,qilin
+Uruguay,2026-08-28 15:02:48.268359,2026,Tecnología y telecomunicaciones,global
+México,2026-08-29 00:27:17.145643,2026,Desconocido,lockbit5
+México,2026-08-29 11:57:47.846417,2026,Manufactura,incransom
+Argentina,2026-08-29 15:01:16.203875,2026,Manufactura,qilin
+Brasil,2026-08-29 15:21:02.506987,2026,Otros servicios,emperador
+Brasil,2026-08-30 09:24:39.960861,2026,Otros servicios,zawoo
+México,2026-08-30 09:49:35.055404,2026,Transporte y logística,thegentlemen
+Brasil,2026-08-30 09:49:55.378641,2026,Salud,thegentlemen
+México,2026-08-30 09:50:56.569945,2026,Agricultura,thegentlemen
+Argentina,2026-08-30 09:52:57.472736,2026,Tecnología y telecomunicaciones,thegentlemen
+Chile,2026-08-30 14:53:50.462411,2026,Salud,direwolf
+Argentina,2026-08-31 19:02:21.022361,2026,Comercio,qilin
+Perú,2026-09-01 02:24:48.790434,2026,Tecnología y telecomunicaciones,everest
+México,2026-09-01 08:56:02.653516,2026,Transporte y logística,krybit
+México,2026-09-01 09:01:41.333446,2026,Educación,krybit
+Colombia,2026-09-01 13:01:29.362549,2026,Transporte y logística,nightspire
+Brasil,2026-09-01 16:25:03.194416,2026,Desconocido,direwolf
+México,2026-09-02 14:56:29.777405,2026,Transporte y logística,incransom
+Brasil,2026-09-03 09:54:12.520621,2026,Manufactura,vexy ransomware
+Ecuador,2026-09-03 12:51:32.806994,2026,Turismo y entretenimiento,vexy ransomware
+Brasil,2026-09-03 16:59:44.086411,2026,Otros servicios,settra
+Chile,2026-09-04 01:30:43.737853,2026,Otros servicios,qilin
+Colombia,2026-09-04 03:20:27.582345,2026,Desconocido,auditteam
+Uruguay,2026-09-04 06:59:19.092117,2026,Servicios profesionales,gunra
+Argentina,2026-09-05 02:50:45.984795,2026,Gobierno,emperador
+México,2026-09-05 17:22:03.885731,2026,Transporte y logística,vexy ransomware
+Brasil,2026-09-05 18:29:44.230169,2026,Transporte y logística,thegentlemen
+Ecuador,2026-09-06 08:21:33.629764,2026,Turismo y entretenimiento,vexy ransomware
+Argentina,2026-09-07 08:22:00.251564,2026,Comercio,vexy ransomware
+Colombia,2026-09-07 16:56:02.087558,2026,Educación,direwolf
+Brasil,2026-09-07 17:51:07.177166,2026,Manufactura,dark project
+Colombia,2026-09-07 21:51:03.214396,2026,Agricultura,thegentlemen
+Perú,2026-09-07 21:51:44.943938,2026,Desconocido,thegentlemen
+Brasil,2026-09-07 21:52:24.536939,2026,Comercio,thegentlemen
+Brasil,2026-09-07 21:53:24.730906,2026,Manufactura,thegentlemen
+Chile,2026-09-07 21:54:15.556609,2026,Energía,thegentlemen
+Brasil,2026-09-07 21:55:57.479911,2026,Otros servicios,thegentlemen
+Argentina,2026-09-07 21:56:17.591537,2026,Comercio,thegentlemen
+Argentina,2026-09-08 15:36:03.996094,2026,Desconocido,lockbit5
+Argentina,2026-09-08 19:48:52.730422,2026,Desconocido,safepay
+Brasil,2026-09-09 14:52:38.749252,2026,Tecnología y telecomunicaciones,vexy ransomware
+Argentina,2026-09-09 16:50:21.164442,2026,Desconocido,auditteam
+Brasil,2026-09-09 21:29:45.944272,2026,Salud,lockbit5
+Colombia,2026-09-10 10:51:39.174918,2026,Servicios profesionales,emperador
+Brasil,2026-09-11 16:01:18.429898,2026,Manufactura,nightspire
+Colombia,2026-09-11 16:59:44.628924,2026,Transporte y logística,nightspire
+México,2026-09-12 10:32:18.460989,2026,Gobierno,krybit
+Brasil,2026-09-14 07:59:50.254687,2026,Transporte y logística,qilin
+Argentina,2026-09-14 13:09:19.372046,2026,Otros servicios,qilin
+Perú,2026-09-15 01:51:14.892970,2026,Manufactura,panzer
+Argentina,2026-09-15 07:08:36.697858,2026,Comercio,thegentlemen
+Brasil,2026-09-15 07:10:19.507694,2026,Servicios profesionales,thegentlemen
+Brasil,2026-09-15 07:13:05.440016,2026,Otros servicios,thegentlemen
+Perú,2026-09-15 07:15:29.439412,2026,Otros servicios,thegentlemen
+Perú,2026-09-15 19:29:06.619312,2026,Gobierno,safepay
+México,2026-09-15 19:31:55.620235,2026,Comercio,safepay
+Argentina,2026-09-16 18:20:54.551776,2026,Otros servicios,auditteam
+Argentina,2026-09-17 07:24:58.489284,2026,Comercio,incransom
+Brasil,2026-09-17 13:23:54.271641,2026,Comercio,akira
+Brasil,2026-09-17 13:24:13.577335,2026,Tecnología y telecomunicaciones,akira
+México,2026-09-17 15:29:52.062745,2026,Tecnología y telecomunicaciones,settra
+Brasil,2026-09-17 15:30:58.748100,2026,Turismo y entretenimiento,settra
+Argentina,2026-09-17 16:03:05.744131,2026,Tecnología y telecomunicaciones,qilin
+México,2026-09-18 10:09:56.603763,2026,Otros servicios,qilin
+Chile,2026-09-18 10:10:42.446298,2026,Agricultura,qilin
+Argentina,2026-09-18 10:11:27.447248,2026,Agricultura,qilin
+Brasil,2026-09-18 15:24:33.536579,2026,Servicios profesionales,n0n
+Argentina,2026-09-18 15:26:43.848015,2026,Gobierno,n0n
+Chile,2026-09-18 21:48:40.205034,2026,Servicios profesionales,lockbit5
+Brasil,2026-09-18 22:23:09.430695,2026,Otros servicios,panzer
+Brasil,2026-09-19 07:50:51.612488,2026,Gobierno,emperador
+Brasil,2026-09-19 16:53:14.452502,2026,Desconocido,arcusmedia
+Argentina,2026-09-20 20:58:23.037069,2026,Otros servicios,dragonforce
+Brasil,2026-09-21 22:16:54.217399,2026,Manufactura,play
+Argentina,2026-09-22 19:55:20.352291,2026,Salud,titan
+Brasil,2026-09-23 09:20:59.298791,2026,Gobierno,emperador
+Perú,2026-09-23 10:24:53.839828,2026,Agricultura,arcusmedia
+Colombia,2026-09-23 14:32:17.327106,2026,Educación,clop
+Argentina,2026-09-24 02:21:19.755959,2026,Otros servicios,barracuda
+Brasil,2026-09-24 12:07:14.853458,2026,Manufactura,incransom
+Colombia,2026-09-24 14:22:50.156804,2026,Finanzas y seguros,qilin
+Brasil,2026-09-25 12:38:34.184085,2026,Agricultura,lockbit5
+Colombia,2026-09-26 08:46:34.628903,2026,Agricultura,thegentlemen
+México,2026-09-26 08:46:55.683269,2026,Manufactura,thegentlemen
+Brasil,2026-09-26 08:47:19.097573,2026,Salud,thegentlemen
+México,2026-09-26 08:47:37.459157,2026,Manufactura,thegentlemen
+Brasil,2026-09-27 13:53:21.721586,2026,Manufactura,arcusmedia
+México,2026-09-27 17:03:11.072620,2026,Desconocido,qilin
+México,2026-09-28 08:33:27.538776,2026,Manufactura,safepay
+Brasil,2026-09-28 17:51:32.755089,2026,Tecnología y telecomunicaciones,emperador
+Argentina,2026-09-28 18:52:00.934584,2026,Manufactura,threeam
+Colombia,2026-09-28 18:52:35.108785,2026,Salud,threeam
+Brasil,2026-09-29 06:00:24.386324,2026,Comercio,lockbit5
+Brasil,2026-09-29 10:36:44.561205,2026,Servicios profesionales,m3rx
+Brasil,2026-09-29 15:51:06.957366,2026,Manufactura,braincipher
+México,2026-09-30 03:34:49.525683,2026,Manufactura,thegentlemen
+Argentina,2026-10-01 06:55:01.164223,2026,Salud,aurora
+México,2026-10-01 09:51:43.266155,2026,Agricultura,emperador
+Brasil,2026-10-01 14:30:43.822473,2026,Otros servicios,ransomhouse
+Brasil,2026-10-01 14:50:50.355750,2026,Gobierno,booba project
+Perú,2026-10-01 21:05:18.872506,2026,Salud,ransomhouse
+Ecuador,2026-10-02 04:50:21.376543,2026,Transporte y logística,barracuda
+Brasil,2026-10-02 14:59:03.626043,2026,Agricultura,akira
+México,2026-10-02 14:59:23.740946,2026,Servicios profesionales,akira
+Brasil,2026-10-02 18:25:00.191826,2026,Otros servicios,panzer
+México,2026-10-03 05:54:28.277305,2026,Servicios profesionales,akira
+Brasil,2026-10-04 14:30:49.735115,2026,Tecnología y telecomunicaciones,direwolf
+Chile,2026-10-04 15:02:27.864865,2026,Manufactura,qilin
+México,2026-10-05 07:30:34.989865,2026,Manufactura,lamashtu
+Brasil,2026-10-05 11:08:22.464562,2026,Tecnología y telecomunicaciones,medusalocker
+Chile,2026-10-05 18:28:07.066601,2026,Desconocido,safepay
+Brasil,2026-10-07 16:02:38.255948,2026,Otros servicios,incransom
+Brasil,2026-10-07 23:29:33.604203,2026,Energía,dragonforce
+Brasil,2026-10-08 02:02:57.968103,2026,Salud,nightspire
+Colombia,2026-10-08 02:03:40.786647,2026,Transporte y logística,nightspire
+Uruguay,2026-10-08 02:04:03.780436,2026,Servicios profesionales,nightspire
+Argentina,2026-10-08 03:31:57.308030,2026,Otros servicios,lockbit5
+Brasil,2026-10-08 14:22:39.888264,2026,Otros servicios,eclipse
+México,2026-10-08 21:07:24.672943,2026,Tecnología y telecomunicaciones,qilin
+Brasil,2026-10-08 21:21:19.222767,2026,Manufactura,eclipse
+Brasil,2026-10-08 21:36:50.533825,2026,Tecnología y telecomunicaciones,umbra
+Brasil,2026-10-09 12:59:37.236746,2026,Salud,termite
+México,2026-10-09 13:30:13.573522,2026,Manufactura,arcusmedia
+Brasil,2026-10-09 13:31:23.706804,2026,Desconocido,arcusmedia
+Argentina,2026-10-09 19:27:08.669491,2026,Desconocido,thegentlemen
+Chile,2026-10-10 12:45:10.486069,2026,Manufactura,qilin
+Argentina,2026-10-10 16:05:54.361768,2026,Gobierno,qilin
+Colombia,2026-10-10 16:06:32.517468,2026,Otros servicios,qilin
+Colombia,2026-10-11 02:58:30.613472,2026,Energía,qilin
+Perú,2026-10-11 05:00:46.698408,2026,Manufactura,dragonforce
+Brasil,2026-10-12 13:57:59.584752,2026,Transporte y logística,n0n
+Brasil,2026-10-12 14:07:25.217799,2026,Transporte y logística,n0n
+Brasil,2026-10-12 14:13:44.837475,2026,Transporte y logística,n0n
+Brasil,2026-10-12 14:15:48.281181,2026,Transporte y logística,n0n
+Ecuador,2026-10-12 14:50:15.217742,2026,Transporte y logística,qilin
+Chile,2026-10-12 15:50:00.634347,2026,Servicios profesionales,interlock
+Argentina,2026-10-13 10:52:09.066700,2026,Servicios profesionales,emperador
+Brasil,2026-10-13 12:31:50.327875,2026,Otros servicios,vexy ransomware
+Perú,2026-10-13 13:57:53.833959,2026,Finanzas y seguros,direwolf
+México,2026-10-13 14:21:42.263176,2026,Energía,qilin
+Ecuador,2026-10-13 17:11:39.540719,2026,Gobierno,hyflock
+Brasil,2026-10-13 17:15:58.362960,2026,Tecnología y telecomunicaciones,hyflock
+Brasil,2026-10-13 23:22:05.398765,2026,Desconocido,n0n
+Brasil,2026-10-14 10:51:31.129638,2026,Salud,emperador
+Brasil,2026-10-14 16:33:00.031011,2026,Finanzas y seguros,incransom
+Brasil,2026-10-15 08:51:31.393271,2026,Otros servicios,emperador
+Brasil,2026-10-15 12:07:07.671129,2026,Tecnología y telecomunicaciones,qilin
+México,2026-10-15 13:20:22.223705,2026,Servicios profesionales,0x00
+México,2026-10-15 16:04:44.914875,2026,Manufactura,lockbit5
+Ecuador,2026-10-16 09:28:24.004927,2026,Gobierno,thegentlemen
+Brasil,2026-10-16 09:30:28.614270,2026,Educación,thegentlemen
+Brasil,2026-10-16 09:30:49.424631,2026,Salud,thegentlemen
+Brasil,2026-10-16 09:32:26.256080,2026,Salud,the seven deadly sins
+Brasil,2026-10-16 09:33:15.232714,2026,Agricultura,thegentlemen
+Brasil,2026-10-16 09:38:49.583988,2026,Servicios profesionales,thegentlemen
+Brasil,2026-10-16 21:53:44.751763,2026,Manufactura,n0n
+Perú,2026-10-18 21:05:22.505062,2026,Comercio,qilin
+Brasil,2026-10-19 10:22:09.403718,2026,Manufactura,emperador
+México,2026-10-19 14:52:46.048800,2026,Desconocido,qilin
+Argentina,2026-10-19 14:53:29.161722,2026,Otros servicios,qilin
+Argentina,2026-10-21 20:54:47.561918,2026,Salud,braincipher
+México,2026-10-22 23:40:29.746474,2026,Desconocido,qilin
+México,2026-10-23 15:25:28.443650,2026,Otros servicios,qilin
+Chile,2026-10-23 15:26:07.900411,2026,Transporte y logística,qilin
+Argentina,2026-10-23 15:26:27.345102,2026,Tecnología y telecomunicaciones,qilin
+Argentina,2026-10-23 16:25:48.851771,2026,Servicios profesionales,qilin
+Argentina,2026-10-24 09:53:58.710021,2026,Salud,n0n
+México,2026-10-24 11:19:59.229175,2026,Manufactura,krybit
+Argentina,2026-10-25 16:56:33.851704,2026,Gobierno,whitearmor
+México,2026-10-26 10:21:11.169920,2026,Transporte y logística,emperador
+México,2026-10-27 14:11:50.212201,2026,Energía,direwolf
+México,2026-10-29 04:03:09.015718,2026,Desconocido,lockbit5
+México,2026-10-30 13:34:19.048819,2026,Servicios profesionales,qilin
+México,2026-10-30 13:35:46.678379,2026,Otros servicios,qilin
+México,2026-10-30 13:36:25.803166,2026,Salud,qilin
+México,2026-10-30 16:40:18.382940,2026,Tecnología y telecomunicaciones,qilin
+México,2026-10-30 18:43:09.038702,2026,Manufactura,rhysida
+Argentina,2026-10-31 07:19:09.281224,2026,Tecnología y telecomunicaciones,thegentlemen
+México,2026-10-31 07:21:35.251693,2026,Manufactura,thegentlemen
+Colombia,2026-10-31 07:28:00.028812,2026,Desconocido,thegentlemen
+Ecuador,2026-10-31 07:30:07.385164,2026,Desconocido,thegentlemen
+México,2026-10-31 07:31:30.393207,2026,Salud,thegentlemen
+Ecuador,2026-10-31 07:31:51.225221,2026,Salud,thegentlemen
+Colombia,2026-10-31 07:32:57.689241,2026,Manufactura,thegentlemen
+México,2026-10-31 07:59:35.931824,2026,Educación,safepay
+Argentina,2026-10-31 08:01:16.169020,2026,Otros servicios,safepay
+Perú,2026-10-31 08:02:23.894723,2026,Otros servicios,safepay
+Ecuador,2026-10-31 08:04:05.227635,2026,Otros servicios,safepay
+Uruguay,2026-10-31 18:51:54.564529,2026,Comercio,emperador
+Chile,2026-11-02 20:21:50.112374,2026,Salud,qilin
+Argentina,2026-11-02 22:26:30.067899,2026,Otros servicios,nightspire
+Chile,2026-11-04 00:53:54.779184,2026,Energía,aoqin
+Argentina,2026-11-04 21:21:00.637460,2026,Manufactura,play
+Brasil,2026-11-04 22:19:30.447149,2026,Manufactura,medusalocker
+Colombia,2026-11-04 22:26:22.535341,2026,Desconocido,medusalocker
+Brasil,2026-11-04 23:14:32.813129,2026,Otros servicios,lockbit5
+Brasil,2026-11-05 06:07:41.138878,2026,Gobierno,thegentlemen
+Brasil,2026-11-05 06:09:03.491171,2026,Comercio,thegentlemen
+Brasil,2026-11-05 06:11:32.497358,2026,Tecnología y telecomunicaciones,thegentlemen
+Brasil,2026-11-05 06:18:10.870881,2026,Finanzas y seguros,destello
+Brasil,2026-11-05 11:20:37.780181,2026,Tecnología y telecomunicaciones,aoqin
+México,2026-11-06 20:21:47.711641,2026,Transporte y logística,eclipse
+Brasil,2026-11-07 13:16:04.118621,2026,Gobierno,rhysida
+Brasil,2026-11-07 18:28:27.314174,2026,Salud,qilin
+México,2026-11-07 19:47:07.430582,2026,Desconocido,qilin
+Colombia,2026-11-08 03:33:23.256858,2026,Salud,whitearmor
+México,2026-11-08 03:47:21.145552,2026,Otros servicios,incransom
+México,2026-11-08 19:51:54.679870,2026,Desconocido,deadlock
+Brasil,2026-11-08 23:32:52.232773,2026,Manufactura,lockbit5
+Colombia,2026-11-09 12:20:40.201661,2026,Tecnología y telecomunicaciones,aoqin
+México,2026-11-10 04:44:31.743538,2026,Comercio,climax inc
+México,2026-11-10 12:51:31.559976,2026,Salud,booba project
+Brasil,2026-11-10 12:53:22.976108,2026,Comercio,climax inc
+México,2026-11-12 09:50:37.027706,2026,Otros servicios,thegentlemen
+Brasil,2026-11-12 09:51:18.737098,2026,Tecnología y telecomunicaciones,thegentlemen
+México,2026-11-12 09:54:05.436455,2026,Otros servicios,thegentlemen
+Perú,2026-11-12 09:54:26.634048,2026,Gobierno,thegentlemen
+Argentina,2026-11-12 09:56:52.824440,2026,Transporte y logística,thegentlemen
+Brasil,2026-11-12 23:18:52.272049,2026,Tecnología y telecomunicaciones,vexy ransomware
+Perú,2026-11-16 19:54:25.773390,2026,Servicios profesionales,qilin
+México,2026-11-17 08:29:19.022956,2026,Desconocido,pixelleaks
+Argentina,2026-11-17 16:51:21.237632,2026,Tecnología y telecomunicaciones,thegentlemen
+Brasil,2026-11-17 16:52:24.038146,2026,Otros servicios,thegentlemen
+Argentina,2026-11-17 16:53:05.069001,2026,Manufactura,thegentlemen
+México,2026-11-18 01:07:18.469939,2026,Comercio,pixelleaks
+Argentina,2026-11-18 05:20:25.862584,2026,Desconocido,aoqin
+México,2026-11-18 07:30:29.050171,2026,Servicios profesionales,pixelleaks
+Colombia,2026-11-18 12:51:35.268174,2026,Comercio,hyflock
+Ecuador,2026-11-18 16:21:59.673919,2026,Otros servicios,lockbit5
+México,2026-11-18 22:09:17.924125,2026,Desconocido,n0n
+México,2026-11-18 22:11:51.685721,2026,Desconocido,n0n
+Argentina,2026-11-19 13:57:49.431551,2026,Finanzas y seguros,soulgroup
+Colombia,2026-11-19 14:04:46.389268,2026,Salud,whitearmor
+Argentina,2026-11-20 19:01:02.428530,2026,Comercio,settra
+Colombia,2026-11-20 23:54:37.944830,2026,Salud,whitearmor
+Ecuador,2026-11-21 18:29:19.159876,2026,Servicios profesionales,safepay
+Argentina,2026-11-21 18:29:55.300437,2026,Finanzas y seguros,safepay
+Chile,2026-11-21 18:31:39.732929,2026,Tecnología y telecomunicaciones,safepay
+Colombia,2026-11-23 04:21:14.432653,2026,Salud,whitearmor
+Brasil,2026-11-23 04:44:15.092794,2026,Servicios profesionales,spacebears
+Brasil,2026-11-23 23:21:20.950015,2026,Tecnología y telecomunicaciones,medusalocker
+México,2026-11-23 23:22:35.483911,2026,Manufactura,qilin
+México,2026-11-24 18:54:43.783187,2026,Otros servicios,thegentlemen
+Perú,2026-11-25 01:22:54.344588,2026,Comercio,climax inc
+México,2026-11-25 02:43:21.943236,2026,Energía,spacebears
+México,2026-11-25 22:30:56.515305,2026,Transporte y logística,n0n
+México,2026-11-25 22:33:31.456019,2026,Finanzas y seguros,n0n
+Colombia,2026-11-27 14:58:55.744068,2026,Manufactura,soulgroup
+México,2026-11-28 13:44:57.027062,2026,Salud,rhysida
+Argentina,2026-11-28 16:54:55.084871,2026,Tecnología y telecomunicaciones,puppeteer
+México,2026-11-29 16:21:34.819132,2026,Energía,eclipse
+Brasil,2026-11-30 08:20:08.107282,2026,Servicios profesionales,thegentlemen
+Brasil,2026-11-30 08:21:11.004110,2026,Gobierno,thegentlemen
+Colombia,2026-11-30 08:21:31.912734,2026,Salud,thegentlemen
+Colombia,2026-11-30 08:25:42.997885,2026,Otros servicios,thegentlemen
+México,2026-11-30 08:26:03.720592,2026,Tecnología y telecomunicaciones,thegentlemen
+Brasil,2026-11-30 16:05:00.858404,2026,Comercio,qilin
+Chile,2026-11-30 17:45:56.573786,2026,Desconocido,qilin
+Brasil,2026-12-01 06:01:49.864709,2026,Comercio,spacebears
+Perú,2026-12-01 12:04:03.091671,2026,Salud,akira
+México,2026-12-01 13:16:28.981891,2026,Otros servicios,qilin
+Chile,2026-12-01 16:09:46.918202,2026,Otros servicios,wallstreet

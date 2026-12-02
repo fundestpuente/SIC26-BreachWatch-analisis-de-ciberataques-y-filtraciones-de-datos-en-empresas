@@ -1,0 +1,11 @@
+pais,organismo,periodo,indicador,valor,unidad,fuente,url
+Colombia,ColCERT,2025,Incidentes gestionados,697,incidentes,Informe anual ColCERT 2025,
+Colombia,ColCERT,2025,Incidentes de fraude,79.83,% de los incidentes,Informe anual ColCERT 2025,
+Colombia,ColCERT,2025,Variación de incidentes frente a 2024,-48.84,%,Informe anual ColCERT 2025,
+Argentina,CERT.ar,2024,Incidentes registrados,438,incidentes,Reporte anual CERT.ar 2024,
+Argentina,CERT.ar,2024,Variación frente a 2023,15,%,Reporte anual CERT.ar 2024,
+Chile,ANCI,2025,Compromiso de cuentas,41,% de los reportes,Agencia Nacional de Ciberseguridad (ANCI),
+Chile,ANCI,mar-dic 2025,Casos de ransomware,18,casos,Agencia Nacional de Ciberseguridad (ANCI),
+Uruguay,CERTuy,2025 (1.er semestre),Incidentes atendidos,17015,incidentes,CERTuy,
+Ecuador,EcuCERT,2025,Víctimas de ransomware,15,víctimas,EcuCERT · Informe anual 2025,https://www.ecucert.gob.ec/estadisticas/
+Ecuador,EcuCERT,2025,Filtraciones de datos,32,filtraciones,EcuCERT · Informe anual 2025,https://www.ecucert.gob.ec/estadisticas/
