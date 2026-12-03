@@ -1,0 +1,16 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datos crudos de ransomware.live: traen nombres y sitios de empresas que los
+# grupos criminales afirman haber atacado. No se publican; solo se sube la
+# tabla agregada (data/clean/ransomware_latam.csv). Se regeneran con:
+#   python -m src.descargar ransomware
+data/raw/ransomware_live/
+
+# Sistema
+.DS_Store
+.streamlit/secrets.toml
